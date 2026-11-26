@@ -15,6 +15,8 @@ export type Payload = {
   epilogue: string[] | null;
   /** Something to do in the real world after solving (texts.md: "Hinweis in der App"). */
   cue: string | null;
+  /** A found note shown after the continuation and in the notebook (texts.md: "Notiz in der App"). */
+  note: { text: string; symbol: 'quill' | null } | null;
 };
 
 export type DayData = Payload & {
@@ -41,7 +43,7 @@ export type GeneratedContent = {
   figures: Figure[];
 };
 
-export type NotebookEntry = 'room' | 'morse' | 'fraktur';
+export type NotebookEntry = 'room' | 'morse' | 'fraktur' | 'plate';
 
 export type Widget =
   | { type: 'keyboard'; hooks: number[]; nameplates: string[]; sentences: string[] }

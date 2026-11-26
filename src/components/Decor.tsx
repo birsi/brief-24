@@ -74,6 +74,20 @@ export function StarIcon({ size = 30, className }: { size?: number; className?: 
   );
 }
 
+/** Gold quill on a round navy ground, like the gold symbols on the book spines (day 22). */
+export function QuillIcon({ size = 48, className }: { size?: number; className?: string }) {
+  return (
+    <svg className={className} width={size} height={size} viewBox="0 0 48 48" role="img" aria-label="Goldene Feder" style={{ flexShrink: 0 }}>
+      <circle cx="24" cy="24" r="23" fill="#14233A" stroke="#8A6A2F" strokeWidth="1.5" />
+      <circle cx="24" cy="24" r="19.5" fill="none" stroke="#8A6A2F" strokeWidth="0.6" opacity="0.7" />
+      <path d="M34.5 9.5 C26 11 18.5 18.5 17.5 31 L20.5 30.2 C28 27 33.5 19.5 34.5 9.5 Z" fill="#8A6A2F" />
+      <path d="M33.5 11 L19 30.5" stroke="#14233A" strokeWidth="1" strokeLinecap="round" />
+      <path d="M26.5 15 l-3.2 0.6 M23.5 19.5 l-3.4 0.2 M28.6 20 l2.2 -0.9" stroke="#14233A" strokeWidth="0.9" strokeLinecap="round" />
+      <path d="M19 30.5 L14.5 37.5" stroke="#8A6A2F" strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export function Ornament({ width = 160 }: { width?: number }) {
   return (
     <svg width={width} height={12} viewBox="0 0 200 12" aria-hidden="true">

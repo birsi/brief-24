@@ -10,7 +10,7 @@ export function parseTexts(md = readFileSync(new URL('../content/texts.md', impo
     const line = raw.trimEnd();
     const dayMatch = line.match(/^## Tag (\d+) – (.+)$/);
     if (dayMatch) {
-      cur = { num: Number(dayMatch[1]), title: dayMatch[2].trim(), meta: '', card: [], narration: [], continuation: [], hints: [], imageNarration: '', imageResolution: '', cue: '' };
+      cur = { num: Number(dayMatch[1]), title: dayMatch[2].trim(), meta: '', card: [], narration: [], continuation: [], hints: [], imageNarration: '', imageResolution: '', cue: '', note: null };
       days[cur.num] = cur;
       section = 'meta';
       continue;
@@ -40,6 +40,10 @@ export function parseTexts(md = readFileSync(new URL('../content/texts.md', impo
       // "Hinweis in der App": shown on screen after the continuation, not read aloud.
       const cue = line.match(/^\*\*Hinweis in der App\*\*:\s*„(.+)“$/);
       if (cue && section === 'continuation') { cur.cue = cue[1]; continue; }
+      // "Notiz in der App": a found note shown as a card after the continuation and in the
+      // notebook's Funde tab; "Feder-Symbol" in the line puts the gold quill next to it.
+      const note = line.match(/\*\*Notiz in der App\*\*.*?:\s*„(.+)“$/);
+      if (note && section === 'continuation') { cur.note = { text: note[1], symbol: /Feder-Symbol/.test(line) ? 'quill' : null }; continue; }
       // Only keep plain narration paragraphs: no labels, lists or quotes.
       if (line.includes('**') || /^[-*>]\s|^\d+\.\s|^\|/.test(line.trim())) {
         if (section === 'narration') cur._stopNarration = true; // the narration ends at the first label

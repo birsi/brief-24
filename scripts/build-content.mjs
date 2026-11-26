@@ -53,6 +53,7 @@ for (let num = 1; num <= 24; num++) {
     record: l.record || null,
     epilogue: l.epilogue || null,
     cue: d.cue || null,
+    note: d.note || null,
   });
 }
 

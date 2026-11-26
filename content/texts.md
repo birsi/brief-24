@@ -75,7 +75,7 @@ Fanny schnupperte am Papier und wedelte, als würde sie den Geruch kennen. Er ro
 
 Auf der Rückseite des Umschlags saß eine Prägung, kaum zu sehen, nur unter den Fingerspitzen zu fühlen. Ein verzierter Bogen, ein paar Buchstaben. Dann endete sie am Rand des Papiers, als hätte jemand den Stempel zu weit außen angesetzt.
 
-Und unter dem letzten Satz stand ein Datum. Wien, am 24. Dezember 1926. Hundert Jahre. Fast auf den Tag.
+Und unter dem letzten Satz stand ein Datum. Wien, am vierundzwanzigsten Dezember neunzehnhundertsechsundzwanzig. Hundert Jahre. Fast auf den Tag.
 
 Jemand erlaubte sich einen Scherz, dachte Larissa. Einen sehr guten Scherz. Aber wer wusste von Fanny?
 
@@ -119,7 +119,7 @@ Niemand kam mehr hinein. Und niemand mehr hinaus.
 
 **Bild Erzählung**: Lobby of a grand Viennese hotel during a heavy snowstorm, snow piling against the tall windows, the Ringstrasse outside white and empty, a tram standing still. An elderly porter in an immaculate dark uniform raises a hand toward a wooden key board with five brass hooks. A man in his thirties with a scarf takes a wet coat from a woman's shoulders, a dark green linen notebook under his arm. A slim woman in her fifties with a strict hair bun watches as a brown brindle boxer with a long, natural, undocked tail shakes snow off its coat onto a Persian rug and her polished shoes
 
-Der alte Portier hieß Albin Kranz. Seit fünfzig Jahren stehe er hinter diesem Empfang, sagte er, als wäre das eine Antwort auf alles. Den Brief habe er selbst zustellen lassen. So stehe es im Register der Zeitpost, eingetragen am 24. Dezember 1926. Mehr wisse er nicht.
+Der alte Portier hieß Albin Kranz. Seit fünfzig Jahren stehe er hinter diesem Empfang, sagte er, als wäre das eine Antwort auf alles. Den Brief habe er selbst zustellen lassen. So stehe es im Register der Zeitpost, eingetragen am vierundzwanzigsten Dezember neunzehnhundertsechsundzwanzig. Mehr wisse er nicht.
 
 Larissa glaubte ihm kein Wort. Und gleichzeitig jedes.
 
@@ -151,7 +151,7 @@ Die App merkt sich die Belegung im Notizbuch: Lenz 7, Baustelle 12, Reiter 19, L
 
 **Video Auflösung** (Vorschlag): Startbild: night, over the shoulder of a woman leaning on the gallery railing of a grand hotel, looking down into the dark lobby: an antique snow globe with a miniature grand hotel inside stands on a velvet cushion in a glass display case, faint gold glow, nobody near it. Bewegung: im Inneren beginnt es langsam zu schneien, obwohl niemand die Kugel berührt. Kamera steht still.
 
-„24“, sagte Albin leise und legte einen schweren Messingschlüssel auf den Tresen.
+„Vierundzwanzig“, sagte Albin leise und legte einen schweren Messingschlüssel auf den Tresen.
 
 Constanze runzelte die Stirn. „Das vergeben wir doch nicht.“
 
@@ -203,7 +203,7 @@ Unter der Mütze lag ein Zettel. Die Buchstaben ergaben keinen Sinn.
 
 Und während Larissa noch darauf starrte, begann hinter ihr die alte Standuhr zu schlagen.
 
-**Audio**: Standuhr mit Gong, acht Schläge (Datei gong-8.wav), danach Stille und leises Schneerieseln. Abspielbar beliebig oft.
+**Audio**: Standuhr mit Gong, acht Schläge (Datei gong.mp3), danach Stille und leises Schneerieseln. Abspielbar beliebig oft.
 
 **Eingabe**: „Wohin wollte Albin dich schicken?“ → **ZEITPOST**
 
@@ -257,11 +257,11 @@ Kleingedruckt unten:
 
 **Bild Erzählung**: A hidden room behind a hotel reception: walls of hundreds of small brass compartments engraved with dates, some doors open and empty, some green with verdigris. On a lectern in the middle an old ledger lies open, one page torn out roughly, leaving a jagged stub. A woman's hand holds a small UV lamp; under its violet light angular rune-like symbols glow on the page. Beside the ledger a card with angular characters and a handwritten note
 
-Der Raum roch nach Papier, Siegellack und kaltem Messing. Die ältesten Fächer trugen Daten aus dem 19. Jahrhundert, die jüngsten reichten bis ins Jahr 2090. Hinter jedem Türchen wartete ein Brief auf seinen Tag.
+Der Raum roch nach Papier, Siegellack und kaltem Messing. Die ältesten Fächer trugen Daten aus dem neunzehnten Jahrhundert, die jüngsten reichten bis ins Jahr zweitausendneunzig. Hinter jedem Türchen wartete ein Brief auf seinen Tag.
 
 Larissa strich mit dem Finger über die Gravuren. Einige Fächer standen offen und waren leer. Andere waren so lange verschlossen, dass sich Grünspan in die Schlitze gefressen hatte.
 
-Albins Register lag aufgeschlagen beim Jahr 1926. Genau die Seite, auf der ihr Brief verzeichnet sein musste, fehlte. Jemand hatte sie herausgerissen, hastig und schief. Nur ein schmaler Rand war geblieben, mit halben Wörtern, die nichts mehr verrieten.
+Albins Register lag aufgeschlagen beim Jahr neunzehnhundertsechsundzwanzig. Genau die Seite, auf der ihr Brief verzeichnet sein musste, fehlte. Jemand hatte sie herausgerissen, hastig und schief. Nur ein schmaler Rand war geblieben, mit halben Wörtern, die nichts mehr verrieten.
 
 Larissa wollte das Buch schon schließen, als ihr etwas auffiel. Die Seite davor glänzte an einer Stelle, als hätte jemand mit einer Tinte geschrieben, die man nicht sehen sollte.
 
@@ -293,7 +293,7 @@ Morgen, beschloss Larissa. Wenn niemand hier war.
 
 ### Vorbereitung
 
-UV-Lampe **und** Runenkarte zusammen in die Schublade unter Larissas Schreibtisch legen (bzw. in die Schreibtischschublade, die du im Kartentext nennst). Batterien der UV-Lampe prüfen. Larissa holt beides an Tag 4 heraus und löst damit das Rätsel. Danach behält sie Lampe und Karte, weil sie an Tag 18 wieder gebraucht werden. Du räumst sie also nicht weg.
+UV-Lampe **und** Runenkarte zusammen in die Schublade unter Larissas Schreibtisch legen (bzw. in die Schreibtischschublade, die du im Kartentext nennst). Batterien der UV-Lampe prüfen. Nach dem Druck die Runen für BIBLIOTHEK mit dem UV-Stift quer über die Registerseite von Karte 4 schreiben und prüfen, dass man sie bei normalem Licht nicht sieht. Larissa holt beides an Tag 4 heraus und löst damit das Rätsel. Danach behält sie Lampe und Karte, weil sie an Tag 18 wieder gebraucht werden. Du räumst sie also nicht weg.
 
 ## Tag 5 – Sechs Alibis
 
@@ -325,9 +325,9 @@ Auf vergilbtem Papier, Handschrift-Font, mit Hotel-Briefkopf:
 
 **Bild Erzählung**: A wood-panelled hotel salon on a snowy afternoon, fire crackling: six people sit stiffly on chairs and sofas, faces half in shadow: a slim woman with a strict hair bun, a well-groomed man in his fifties, a man in his thirties with a scarf, a very old woman with silver hair, a young maid in a black uniform with a white apron, a broad-shouldered cook in a white jacket. In the best armchair by the fire, the one with velvet tassels, a brown brindle boxer with a long, natural, undocked tail sprawls comfortably. A folded handwritten night log on a side table
 
-Die Bibliothek roch nach Leder und kaltem Kaminrauch. Larissa ging die Regale entlang, Fanny dicht an ihrer Seite, bis sie das Zeichen fand. Dasselbe, das Albin unten auf seinen Zettel gemalt hatte.
+Die Bibliothek roch nach Leder und kaltem Kaminrauch. Larissa ging die Regale entlang, Fanny dicht an ihrer Seite, bis sie das Zeichen fand: eine kleine goldene Mondsichel auf einem Buchrücken.
 
-Zwischen den Seiten steckte ein gefaltetes Blatt. Albins Nachtbuch. Jeder Nachtportier im Morgenstern führte eines, seit 1873. Albin hatte die letzte Nacht vor seinem Verschwinden genau notiert, als hätte er geahnt, dass jemand es lesen würde.
+Zwischen den Seiten steckte ein gefaltetes Blatt. Albins Nachtbuch. Jeder Nachtportier im Morgenstern führte eines, seit achtzehnhundertdreiundsiebzig. Albin hatte die letzte Nacht vor seinem Verschwinden genau notiert, als hätte er geahnt, dass jemand es lesen würde.
 
 Am Nachmittag bat Constanze alle in den Salon. Draußen schneite es noch immer. Im Kamin knackte das Holz, und niemand setzte sich bequem hin.
 
@@ -344,13 +344,13 @@ Die App zeigt sechs Silhouetten. Ein Tipp spielt die Aussage ab, der Text ersche
 - **Jonas Reiter**: Ich habe bis nach Mitternacht in der Bibliothek geschrieben.
 - **Frau Elisabeth Lenz**: Ich schlafe um neun. Immer.
 - **Mira Novak**: Um zehn hatte ich Dienstschluss. Ich bin sofort hinauf in mein Zimmer.
-- **Bruno Kessler**: Ich habe bis Mitternacht die Küche geputzt. Allein.
+- **Bruno Kessler**: Ich war bis halb eins in der Küche und habe aufgeräumt, wie jeden Abend.
 
 Danach tippt Larissa auf die Person, die gelogen hat.
 
 **Eingabe**: „Wer hat gelogen?“ → **MIRA**
 
-Logik: Um 23:40 spricht in der Küche eine Frau. Constanze ist im Büro, Frau Lenz schläft. Mira behauptet, sie sei im Zimmer gewesen, also lügt sie. Bruno deckt sie. Gibt Larissa **BRUNO** ein, antwortet die App: „Er schweigt. Aber er war nicht allein in der Küche.“
+Logik: Um 23:40 spricht in der Küche eine Frau. Constanze ist im Büro, Frau Lenz schläft. Mira behauptet, sie sei im Zimmer gewesen, also lügt sie. Bruno lügt nicht, er verschweigt nur, dass er nicht allein war. Gibt Larissa **BRUNO** ein, antwortet die App: „Er schweigt. Aber er war nicht allein in der Küche.“
 
 ### App – Fortsetzung (Audio)
 
@@ -407,7 +407,7 @@ Hinter dem Schreibtisch stand ein alter Tresor. Drei Rädchen.
 
 **Bild Erzählung**: An elegant hotel director's office in winter: a desk piled with unpaid bills and a wine list covered in pencil notes, behind it an old heavy safe with three brass number dials. A slim woman with a strict hair bun is just leaving through the door; a woman in a modern winter coat stands alone by the desk looking at the safe, a brown brindle boxer with a long, natural, undocked tail beside her with its head tilted, snow outside the window
 
-Das Hotel gehöre ihrer Familie seit 1873, sagte Constanze. Und der Bank seit drei Jahren.
+Das Hotel gehöre ihrer Familie seit achtzehnhundertdreiundsiebzig, sagte Constanze. Und der Bank seit drei Jahren.
 
 Sie erzählte vom Weinkeller, den ihr Urgroßvater angelegt hatte. Von Flaschen, die älter waren als die Republik. Und davon, dass sie im Herbst die ersten verkaufen musste, eine nach der anderen, still, damit niemand es merkte. Sie sprach ruhig. Zu ruhig für jemanden, dem gerade das Wertvollste im ganzen Haus gestohlen worden war.
 
@@ -471,7 +471,7 @@ Am Morgen kam Fanny zurück. Mit etwas im Maul.
 
 In Fannys Maul lag eine Perle. Eine einzige, matt und warm, als hätte sie lange auf einer Haut gelegen.
 
-Larissa folgte ihr in den Dienstbotengang. Hinter der unscheinbaren Tür begann eine andere Welt. Schmale Stufen, nackte Glühbirnen, der Geruch von Bohnerwachs und Bügelstärke. Hier liefen die Zimmermädchen und Pagen seit 150 Jahren, unsichtbar für die Gäste.
+Larissa folgte ihr in den Dienstbotengang. Hinter der unscheinbaren Tür begann eine andere Welt. Schmale Stufen, nackte Glühbirnen, der Geruch von Bohnerwachs und Bügelstärke. Hier liefen die Zimmermädchen und Pagen seit hundertfünfzig Jahren, unsichtbar für die Gäste.
 
 Auf der dritten Stufe lag die nächste Perle. Dann noch eine. Dann ein ganzer Faden, gerissen, die Perlen verstreut. Doch nicht zufällig. Jemand hatte sie hingelegt, in kleinen Gruppen, große und kleine, mit goldenen Knoten dazwischen.
 
@@ -533,9 +533,9 @@ Larissa setzte sich zu ihr. Die alte Dame musterte sie lange, mit Augen, die vie
 
 Fanny legte ihr ohne Umschweife den Kopf auf den Schoß. Frau Lenz kraulte sie hinter den Ohren und schob ihr den Keks von der Untertasse zu. Der Tee bleibe ja ohnehin stehen, sagte sie.
 
-103 sei sie, sagte Frau Lenz. Und jedes Jahr zu Weihnachten im Morgenstern. Schon als kleines Mädchen, mit ihren Eltern, in den Jahren, als Wien noch nach Kohle und Maronen roch.
+Hundertdrei sei sie, sagte Frau Lenz. Und jedes Jahr zu Weihnachten im Morgenstern. Schon als kleines Mädchen, mit ihren Eltern, in den Jahren, als Wien noch nach Kohle und Maronen roch.
 
-Einmal, in einem sehr kalten Winter, habe in Zimmer 24 eine Dame gewohnt. Eine Dame mit einem Hund, der genauso schnaufte wie dieser hier. Die Dame habe ihr eine Orange geschenkt und ihr gezeigt, wie man im Schnee Engel macht. Und dann, am Heiligen Abend, sei sie fort gewesen. Einfach fort. Niemand habe je wieder von ihr gesprochen.
+Einmal, in einem sehr kalten Winter, habe in Zimmer vierundzwanzig eine Dame gewohnt. Eine Dame mit einem Hund, der genauso schnaufte wie dieser hier. Die Dame habe ihr eine Orange geschenkt und ihr gezeigt, wie man im Schnee Engel macht. Und dann, am Heiligen Abend, sei sie fort gewesen. Einfach fort. Niemand habe je wieder von ihr gesprochen.
 
 Frau Lenz legte das Album auf den Tisch und schlug es auf. Alte Fotografien, gezackte Ränder, Gesichter, die längst niemand mehr kannte.
 
@@ -587,7 +587,7 @@ Sie war seltsam verdreht.
 
 **Bild Erzählung**: A tiny porter's lodge in a grand Viennese hotel, barely bigger than a wardrobe: a wooden chair, a narrow writing desk, an old cast-iron radiator, a faded wall calendar from 1998. The bottom drawer of the desk is pulled open, full of receipts and pencil stubs. A woman in a modern winter coat, seen from behind, holds an old photograph up to the lamp light; it shows the glass base of a snow globe from below. In the doorway a well-groomed man in his fifties in a dark three-piece suit leans against the frame, an expensive camel overcoat draped over his forearm, a thin smile
 
-Die Portierloge war kaum größer als ein Kleiderschrank. Ein Stuhl, ein Pult, ein Heizkörper, der nicht mehr heizte. An der Wand hing ein Kalender von 1998, nie abgenommen.
+Die Portierloge war kaum größer als ein Kleiderschrank. Ein Stuhl, ein Pult, ein Heizkörper, der nicht mehr heizte. An der Wand hing ein Kalender von neunzehnhundertachtundneunzig, nie abgenommen.
 
 In der untersten Schublade, unter Quittungen und Bleistiftstummeln, lag die Fotografie. Larissa drehte sie im Licht. Die Schrift am Sockel war alt, geschwungen und eng, wie in den Briefen von Urgroßeltern. Und sie lief in die falsche Richtung.
 
@@ -607,9 +607,9 @@ Larissa sah ihm nach. Dann wieder auf die Fotografie. Was auch immer da stand, e
 
 **Bild Auflösung**: Close-up of the back of an old photograph in a woman's hand, a small vintage Austrian postage stamp glued to it showing a grand hotel facade in falling snow, a round black postmark across one corner, the stamp just coming loose at its edge, a narrow wooden desk and an open drawer with receipts and pencil stubs blurred in the background, warm lamp light
 
-Hernals. Eine Glashütte in der Vorstadt, 1926.
+Hernals. Eine Glashütte in der Vorstadt, neunzehnhundertsechsundzwanzig.
 
-Als Larissa die Fotografie umdrehte, um sie zurückzulegen, löste sich etwas von der Rückseite. Eine Briefmarke, die jemand sorgfältig daraufgeklebt hatte. Sie zeigte das Morgenstern im Schnee. Gestempelt am Heiligen Abend 1926.
+Als Larissa die Fotografie umdrehte, um sie zurückzulegen, löste sich etwas von der Rückseite. Eine Briefmarke, die jemand sorgfältig daraufgeklebt hatte. Sie zeigte das Morgenstern im Schnee. Gestempelt am Heiligen Abend neunzehnhundertsechsundzwanzig.
 
 Dem Tag, an dem ihr Brief geschrieben worden war.
 
@@ -705,7 +705,7 @@ Auf dem Boden lagen frische Krümel von Schnee. Fanny schnaufte und zog. Sie fol
 
 Albin musste diesen Ort gekannt haben. Er hatte ihr den Weg aufgeschrieben, als hätte er gewusst, dass Hartl hierher fliehen würde.
 
-Auf dem untersten Regal lag ein zusammengefalteter Zettel. Oben auf dem Papier ein kleines goldenes Wappen, das ihr bekannt vorkam. Sie wusste nur nicht mehr, woher. Darunter Zahlen, sonst nichts. Und ein kleines Zeichen in der Ecke. Larissa kannte es. Sie hatte ein Buch mit genau diesem Zeichen gesehen.
+Auf dem untersten Regal lag ein zusammengefalteter Zettel. Oben auf dem Papier ein kleines goldenes Wappen, das ihr bekannt vorkam. Sie wusste nur nicht mehr, woher. Darunter Zahlen, sonst nichts. Und in der Ecke ein kleines goldenes Zeichen, eine Glocke. Dieselbe Art Zeichen wie die Mondsichel auf dem Buchrücken in der Bibliothek. Irgendwo musste es ein Buch mit dieser Glocke geben.
 
 **Eingabe**: „Was hat Hartl anfertigen lassen?“ → **REPLIK**
 
@@ -781,7 +781,7 @@ Jemand sei schneller gewesen.
 
 Larissa glaubte ihm. Das war das Schlimmste daran. Der Dieb, den sie gejagt hatte, war nur ein kleiner Betrüger, der zu spät gekommen war. Und die echte Kugel war noch immer verschwunden.
 
-Als sie zurück in Zimmer 24 kam, lag etwas auf dem Boden. Jemand hatte einen Umschlag unter der Tür durchgeschoben. Braunes Papier, ein Stempel, verblasst. Polizeidirektion Wien. 1926.
+Als sie zurück in Zimmer vierundzwanzig kam, lag etwas auf dem Boden. Jemand hatte einen Umschlag unter der Tür durchgeschoben. Braunes Papier, ein Stempel, verblasst. Polizeidirektion Wien. Neunzehnhundertsechsundzwanzig.
 
 Fanny schnupperte daran und wedelte.
 
@@ -894,13 +894,13 @@ Die Glashütte lag in einem Hinterhof, zwischen einer Tischlerei und einem Kohle
 
 Der Glasbläser war alt, hatte Brandnarben an den Händen und erzählte, ohne gefragt zu werden. Sein Großvater habe die Werkstatt gegründet. Schneekugeln, Christbaumschmuck, Lampenschirme für die halbe Ringstraße.
 
-Als Larissa nach dem Jahr 1926 fragte, holte er ein Buch aus dem Schrank, so schwer, dass er es mit beiden Händen tragen musste. Jede Bestellung hatte eine Nummer, sauber eingetragen, mit Tinte, die braun geworden war.
+Als Larissa nach dem Jahr neunzehnhundertsechsundzwanzig fragte, holte er ein Buch aus dem Schrank, so schwer, dass er es mit beiden Händen tragen musste. Jede Bestellung hatte eine Nummer, sauber eingetragen, mit Tinte, die braun geworden war.
 
 Die Seiten waren voll. Hunderte Nummern. Larissa wusste nicht, welche sie suchen sollte.
 
 Dann fiel ihr Blick auf Fanny, die an der Tür saß und die Hitze des Ofens misstrauisch beäugte. Und auf ihren eigenen Zimmerschlüssel, den sie noch immer in der Manteltasche trug.
 
-Eine Dame in Zimmer 24. Mit einem Hund.
+Eine Dame in Zimmer vierundzwanzig. Mit einem Hund.
 
 **Rätsel (nur Bildschirm)**: Eine Doppelseite des Bestellbuchs mit vielen Bestellnummern, Kunden und Waren. Die richtige Zeile wird nach Eingabe hervorgehoben.
 
@@ -910,15 +910,15 @@ Eine Dame in Zimmer 24. Mit einem Hund.
 
 **Bild Auflösung**: Close-up of an old order book entry in faded brown ink, order number 120, a pencil sketch of two identical snow globes, one with a small hollow drawn in its base; instead of a signature a faint blind-embossed mark pressed into the paper, a woman's fingertips touching it
 
-Nummer 120. Hotel Morgenstern. Zwei Schneekugeln, identisch, nach Fotografie des Hauses. Eine davon mit Hohlraum im Sockel, Verschluss nach Angabe der Bestellerin.
+Nummer hundertzwanzig. Hotel Morgenstern. Zwei Schneekugeln, identisch, nach Fotografie des Hauses. Eine davon mit Hohlraum im Sockel, Verschluss nach Angabe der Bestellerin.
 
 Statt einer Unterschrift trug die Zeile nur einen kleinen Abdruck, blind ins Papier gedrückt. Zu schwach, um ihn zu lesen. Aber Larissa kannte das Gefühl unter den Fingerspitzen. Genau so fühlte sich die Rückseite ihres Umschlags an.
 
 Larissa merkte, dass sie die Luft anhielt.
 
-Die Zahl hatte gestimmt. Zimmer 24, mal fünf. Fanny war fünf. Aber der Hund der Dame von 1926? Woher sollte Larissa wissen, wie alt er gewesen war? Sie hatte einfach gerechnet, ohne nachzudenken. Und es hatte gestimmt.
+Die Zahl hatte gestimmt. Zimmer vierundzwanzig, mal fünf. Fanny war fünf. Aber der Hund der Dame von neunzehnhundertsechsundzwanzig? Woher sollte Larissa wissen, wie alt er gewesen war? Sie hatte einfach gerechnet, ohne nachzudenken. Und es hatte gestimmt.
 
-Der Glasbläser klappte das Buch zu. „Komisch“, sagte er. Sie seien schon die Zweite diese Woche, die nach Nummer 120 frage. Vor ein paar Tagen sei ein Herr da gewesen. Sehr höflich. Er habe sich alles genau notiert.
+Der Glasbläser klappte das Buch zu. „Komisch“, sagte er. Sie seien schon die Zweite diese Woche, die nach Nummer hundertzwanzig frage. Vor ein paar Tagen sei ein Herr da gewesen. Sehr höflich. Er habe sich alles genau notiert.
 
 ### Hinweise
 
@@ -952,11 +952,11 @@ Der Prunksaal war so still, dass Larissa ihren eigenen Atem hörte. Unter der Ku
 
 Fanny hatte draußen warten müssen, beim Portier, der sie mit Keksen bestach.
 
-Die Chronik des Morgenstern war ein schmaler Band, kaum benutzt. Larissa blätterte durch Bälle, Hochzeiten, Kaiserbesuche. Dann, bei Seite 120, fiel ihr etwas in den Schoß.
+Die Chronik des Morgenstern war ein schmaler Band, kaum benutzt. Larissa blätterte durch Bälle, Hochzeiten, Kaiserbesuche. Dann, bei Seite hundertzwanzig, fiel ihr etwas in den Schoß.
 
-Ein Blatt aus dünnem Karton, mit kleinen rechteckigen Fenstern, wie eine Maske für Buchstaben. Und in der Ecke dasselbe goldene Zeichen, das sie aus Albins Schrift kannte.
+Ein Blatt aus dünnem Karton, mit kleinen rechteckigen Fenstern, wie eine Maske für Buchstaben. Und in der Ecke ein kleines goldenes Zeichen, eine Sanduhr. Nach der Mondsichel und der Glocke das dritte.
 
-Seite 120. Dieselbe Zahl wie die Bestellung.
+Seite hundertzwanzig. Dieselbe Zahl wie die Bestellung.
 
 Larissa las den Absatz über die Zeitpost. Ein Archiv, das nur der Oberportier kannte. Ein Schlüssel im Sockel der Kugel. Das passte zu allem, was sie wusste. Aber es verriet nicht, wo der Weg begann.
 
@@ -986,7 +986,7 @@ Als sie die Schablone zurück in die Chronik legen wollte, bemerkte sie, dass au
 
 ### Vorbereitung
 
-Gold-Symbol auf den Rücken von Buch 3 kleben. Beilage „Schablone“ auf dünnen Karton drucken (gleicher Drucker, 100 % Skalierung wie Karte 15), die sieben rot gestrichelten Fenster ausschneiden, auf Seite 120 von Buch 3 legen.
+Gold-Symbol auf den Rücken von Buch 3 kleben. Beilage „Schablone“ in der kleinen Version (Datei „Schablone-und-Registerfragment-klein“, passend zur verkleinerten Karte 15 auf der Klappkarte) auf dünnen Karton drucken (gleicher Drucker, 100 % Skalierung), die sieben rot gestrichelten Fenster ausschneiden, auf Seite 120 von Buch 3 legen.
 
 ## Tag 16 – Unter dem Steffl
 
@@ -1016,7 +1016,7 @@ Jonas hob sein Häferl. Und während er redete, spürte Larissa, dass irgendetwa
 
 **Jonas spricht (Audio, eigene Stimme)**: Die App spielt vier Sätze nacheinander ab, jeder erscheint als Karte zum Antippen:
 
-1. Das Morgenstern wurde 1873 eröffnet, zur Weltausstellung. Steht in jedem Reiseführer.
+1. Das Morgenstern wurde achtzehnhundertdreiundsiebzig eröffnet, zur Weltausstellung. Steht in jedem Reiseführer.
 2. Hartl ist ein Aufschneider. Murano, Dornbach, der verkauft seiner eigenen Großmutter eine Replik.
 3. Frau Lenz erzählt jedem von der Dame mit dem Hund. Die arme Frau lebt in ihrer eigenen Zeit.
 4. Wer die Kugel hat, hat noch lange nicht, was in ihrem Sockel steckt.
@@ -1067,7 +1067,7 @@ Larissa fuhr hinaus, an Schönbrunn vorbei. Der Grabstein war alt, verwittert, o
 
 Der Hietzinger Friedhof lag still unter dem Schnee. Krähen saßen auf den Kreuzen, und irgendwo hinter der Mauer läutete eine Glocke.
 
-Gruppe 13 war ein vergessener Winkel. Die Gräber dort waren alt, die Namen kaum noch lesbar, die Wege nicht geräumt. Nur zu einem Stein führten Spuren. Frische Spuren, mit dem breiten Abdruck von Männerschuhen.
+Gruppe dreizehn war ein vergessener Winkel. Die Gräber dort waren alt, die Namen kaum noch lesbar, die Wege nicht geräumt. Nur zu einem Stein führten Spuren. Frische Spuren, mit dem breiten Abdruck von Männerschuhen.
 
 Vor dem Stein brannte eine rote Grabkerze. Jemand hatte sie heute angezündet.
 
@@ -1125,7 +1125,7 @@ Oben stand die Tür von Zimmer 24 offen.
 
 Im Treppenhaus war es so dunkel, dass Larissa die Hand vor Augen nicht sah. Irgendwo unten rief Constanze nach Kerzen. Fanny drückte sich an ihr Bein.
 
-Zimmer 24 war durchwühlt. Die Schubladen herausgerissen, die Matratze verschoben, der Inhalt ihrer Tasche über den Teppich verstreut. Wer auch immer hier gewesen war, hatte etwas Bestimmtes gesucht.
+Zimmer vierundzwanzig war durchwühlt. Die Schubladen herausgerissen, die Matratze verschoben, der Inhalt ihrer Tasche über den Teppich verstreut. Wer auch immer hier gewesen war, hatte etwas Bestimmtes gesucht.
 
 Und gefunden. Der Umschlag war fort. Der vergilbte Umschlag mit der Prägung, in dem ihr Brief gekommen war. Den Brief selbst trug Larissa seit Tagen in der Manteltasche. Aber der Umschlag, mit dem Zustelldatum und dem Vermerk der Zeitpost, war verschwunden.
 
@@ -1205,7 +1205,7 @@ Keine Platte. Kein Schalter. Nur Verschlüsse, Fugen, kleine Hebel. Albins Gramm
 
 **Bild Auflösung**: A deep candle-lit stone wine cellar under a closed Heuriger in Sievering, barrels and dusty bottles in the shadows; on a barrel an antique wooden gramophone with a brass horn, a shellac record on it whose paper label shows only the handwritten number "1224" (the only legible text); a candle and a small folded note beside it; a woman lowers the needle, a brown brindle boxer with a long, natural, undocked tail pressed trembling against her legs
 
-Im Grammophon lag eine Schellackplatte. Auf dem Etikett nur eine Nummer, mit Tinte geschrieben. Aufnahme 1224.
+Im Grammophon lag eine Schellackplatte. Auf dem Etikett nur eine Nummer, mit Tinte geschrieben. Aufnahme zwölf vierundzwanzig.
 
 Larissa setzte die Nadel auf. Erst Rauschen, Knistern, das Geräusch von hundert Jahren. Dann eine Stimme. Eine Frauenstimme, leise und klar, so nah, als stünde jemand direkt hinter ihr.
 
@@ -1259,7 +1259,7 @@ Larissa wusste, dass man fremde Notizbücher nicht öffnet. Sie öffnete es trot
 
 Auf dem Rücken das goldene Wappen, der Turm zwischen zwei Sternen. Dasselbe Wappen wie auf Hartls Zettel in der Stiefelkammer. Sie hatte es für Hartls Wappen gehalten. Für das von Dornbach.
 
-Die Seiten waren voll. Skizzen des Uhrturms. Der Grundriss der Zeitpost. Eine Notiz über eine Bestellung in Hernals, Nummer 120, Hohlraum im Sockel. Und eine lange Liste mit Namen. Berühmte Wiener Namen, Komponisten, Ärzte, Fürstinnen. Hinter jedem eine Zahl. Hinter manchen sehr hohe Zahlen.
+Die Seiten waren voll. Skizzen des Uhrturms. Der Grundriss der Zeitpost. Eine Notiz über eine Bestellung in Hernals, Nummer hundertzwanzig, Hohlraum im Sockel. Und eine lange Liste mit Namen. Berühmte Wiener Namen, Komponisten, Ärzte, Fürstinnen. Hinter jedem eine Zahl. Hinter manchen sehr hohe Zahlen.
 
 Es waren keine Leser. Es waren Preise.
 
@@ -1273,7 +1273,7 @@ Larissa kannte diesen Riss. Sie hatte die andere Hälfte gesehen, an ihrem viert
 
 **Video Auflösung** (Vorschlag): Startbild: the two halves of a torn ledger page joined on a library table, the line about Reiter now readable, the silhouette of a man with a scarf reflected in the dark window behind. Bewegung: Kamera hebt sich langsam vom Papier zum Fenster, die Spiegelung bekommt Schärfe.
 
-Eingesehen am 30. November. Einen Tag bevor der Page an ihrer Tür geklingelt hatte.
+Eingesehen am dreißigsten November. Einen Tag bevor der Page an ihrer Tür geklingelt hatte.
 
 Jonas hatte den Brief nicht gefunden. Er hatte auf ihn gewartet.
 
@@ -1281,7 +1281,7 @@ Im Fenster spiegelte sich eine Gestalt. Larissa drehte sich nicht um. Sie wusste
 
 „Sie hätten das nicht lesen sollen“, sagte Jonas. Seine Stimme war freundlich wie immer. Das war das Schlimmste daran.
 
-Er nahm ihr das Notizbuch aus der Hand. Hartl sei nützlich gewesen, sagte er, aber gierig und ungeschickt. Die Kugel sei ihm egal. Was zähle, sei das Archiv. 150 Jahre Briefe, die nie jemand lesen durfte. Liebesbriefe, Geständnisse, Testamente. Dornbach habe Käufer für jeden einzelnen.
+Er nahm ihr das Notizbuch aus der Hand. Hartl sei nützlich gewesen, sagte er, aber gierig und ungeschickt. Die Kugel sei ihm egal. Was zähle, sei das Archiv. Hundertfünfzig Jahre Briefe, die nie jemand lesen durfte. Liebesbriefe, Geständnisse, Testamente. Dornbach habe Käufer für jeden einzelnen.
 
 Ohne den Schlüssel sei das Archiv nur eine Wand, sagte er. „Und Sie werden ihn für mich finden.“
 
@@ -1291,13 +1291,13 @@ Trau nicht dem, der dir zuerst hilft. Larissa hatte den Satz zweimal gehört. Un
 
 ### Hinweise
 
-1. Diese Karte passt an eine Karte, die du schon hast.
-2. Lege Karte 20 an den Riss von Karte 4 und lies die unterste Zeile.
+1. Das Blatt, das bei Karte 20 liegt, passt an eine Karte, die du schon hast.
+2. Lege das Registerfragment an den Riss von Karte 4 und lies die unterste Zeile.
 3. REITER
 
 ### Vorbereitung
 
-Beilage „Registerfragment“ drucken und links exakt entlang der gedruckten Risskante ausschneiden, sonst entlang der gestrichelten Linie. Die Kante ist geometrisch identisch mit der Kante auf Karte 4. Fragment zu Karte 20 legen.
+Beilage „Registerfragment“ in der kleinen Version (Datei „Schablone-und-Registerfragment-klein“, passend zur verkleinerten Karte 4) drucken und links exakt entlang der gedruckten Risskante ausschneiden, sonst entlang der gestrichelten Linie. Die Kante ist geometrisch identisch mit der Kante auf Karte 4. Fragment zu Karte 20 legen.
 
 ## Tag 21 – Der Oberportier
 
@@ -1323,7 +1323,7 @@ Vor ihm auf dem Tresen lag ein Zylinder aus Messing, mit sechs Ringen voller Buc
 
 „In Sievering“, sagte Albin. „Bei meinem Bruder. Im Keller, bei der Kugel.“
 
-Er erzählte es ruhig, wie man eine alte Geschichte erzählt. Seit fünfzig Jahren führe er das Register der Zeitpost. Und seit fünfzig Jahren stehe darin, auf der letzten Seite, eine Anweisung in einer Handschrift, die er nicht kannte. In der Nacht vom 2. auf den 3. Dezember 2026: Nimm die Kugel aus der Vitrine, noch vor eins. Jemand wird kommen, um sie zu holen.
+Er erzählte es ruhig, wie man eine alte Geschichte erzählt. Seit fünfzig Jahren führe er das Register der Zeitpost. Und seit fünfzig Jahren stehe darin, auf der letzten Seite, eine Anweisung in einer Handschrift, die er nicht kannte. In der Nacht vom zweiten auf den dritten Dezember zweitausendsechsundzwanzig: Nimm die Kugel aus der Vitrine, noch vor eins. Jemand wird kommen, um sie zu holen.
 
 Er habe es lange für einen Scherz gehalten, sagte Albin. Bis in diesem Herbst ein höflicher Herr mit grünem Notizbuch nach der Zeitpost gefragt habe.
 
@@ -1389,7 +1389,7 @@ Zuerst geschah nichts. Dann ein Ruck, ein Seufzen von altem Metall. Und das Uhrw
 
 „Es spricht“, sagte Albin leise. „Hören Sie zu.“
 
-**Audio (Uhrwerk)**: Ticken in Morse, mit deutlichen Pausen zwischen den Buchstaben, einmal abgespielt (die Spielerin kann es beliebig oft erneut antippen): ...- / .. / . / .-.
+**Audio (Uhrwerk)**: Ticken in Morse, mit deutlichen Pausen zwischen den Buchstaben, dreimal wiederholt: ...- / .. / . / .-.
 
 **Notizbuch**: Das Morse-Alphabet aus Tag 7.
 
@@ -1397,19 +1397,19 @@ Zuerst geschah nichts. Dann ein Ruck, ein Seufzen von altem Metall. Und das Uhrw
 
 ### App – Fortsetzung (Audio)
 
-**Video Auflösung** (Vorschlag): Startbild: inside a clock tower, giant brass and iron gears, a tiny ornate key in a small lock at the centre, behind it a milky clock face with snowy Vienna. Bewegung: die Zahnräder setzen sich langsam in Bewegung, die Zeiger hinter dem Zifferblatt rücken von zwölf weiter, hinter dem vierten Zahnrad springt eine kleine Klappe auf und eine gravierte Messingplatte schimmert, Schneeflocken treiben vorbei.
+**Video Auflösung** (Vorschlag): Startbild: inside a clock tower, giant brass and iron gears, a tiny ornate key in a small lock at the centre, behind it a milky clock face with snowy Vienna. Bewegung: die Zahnräder setzen sich langsam in Bewegung, die Zeiger hinter dem Zifferblatt rücken von zwölf weiter, hinter dem vierten Zahnrad springt eine kleine Klappe auf und eine Messingplatte mit einer eingravierten Feder schimmert, Schneeflocken treiben vorbei.
 
 Vier.
 
-Die Zeiger, die seit Jahren auf zwölf gestanden hatten, rückten weiter. Und hinter dem vierten Zahnrad öffnete sich eine Klappe. Darin lag eine schmale Messingplatte, graviert.
+Die Zeiger, die seit Jahren auf zwölf gestanden hatten, rückten weiter. Und hinter dem vierten Zahnrad öffnete sich eine Klappe. Darin lag eine schmale Messingplatte. Eingraviert war eine kleine Feder, darunter ein Satz.
 
 Zwischen den Büchern, die du liebst. Hinter dem vierten.
 
-Albin legte ihr die Hand auf die Schulter. Das Archiv öffne sich nicht vor dem Heiligen Abend, sagte er. So stehe es im Register. Aber sie solle schon wissen, wo es auf sie warte.
+„Drei Zeichen haben Sie schon gefunden“, sagte Albin. „Den Mond, die Glocke, die Sanduhr. Das vierte trägt eine Feder.“ Er legte ihr die Hand auf die Schulter. Das Archiv öffne sich nicht vor dem Heiligen Abend, sagte er. So stehe es im Register. Aber sie solle schon wissen, wo es auf sie warte.
 
 Unten auf der Treppe knarrte eine Stufe. Fanny drehte sich um und knurrte in die Dunkelheit hinein.
 
-Auf der **Notiz in der App** steht danach: „Zwischen den Büchern, die du liebst. Hinter dem vierten.“
+Auf der **Notiz in der App** steht danach, neben dem goldenen Feder-Symbol (dasselbe wie auf dem Aufkleber von Buch 4): „Zwischen den Büchern, die du liebst. Hinter dem vierten.“
 
 ### Hinweise
 
@@ -1419,7 +1419,7 @@ Auf der **Notiz in der App** steht danach: „Zwischen den Büchern, die du lieb
 
 ### Vorbereitung
 
-Am Abend vorher die Box mit Prägestempel, leerem Umschlag und Briefpapier hinter Buch 4 ins Regal stellen, mit Vorhangschloss auf 1-8-7. Buch 4 trägt sein Gold-Symbol am Rücken. Larissa findet die Box heute, kann sie aber erst am 24. öffnen.
+Am Abend vorher den Feder-Aufkleber auf den Rücken von Buch 4 kleben (erst jetzt, nicht früher) und die Box mit Prägestempel, leerem Umschlag, Briefpapier und einer Feder bzw. einem schönen Füller hinter Buch 4 ins Regal stellen, mit Vorhangschloss auf 1-8-7. Larissa findet die Box heute, kann sie aber erst am 24. öffnen.
 
 **Audio**: Das Morse-Ticken als eigene Datei, Tempo eher langsam, kurze Ticks ca. 0,15 s, lange ca. 0,45 s, Buchstabenpause ca. 1 s.
 
@@ -1441,9 +1441,9 @@ Sie war nicht allein.
 
 **Bild Erzählung**: A dark wood-panelled hotel library just before midnight, lit by a single candle: a woman sits in front of the fourth bookshelf; a man in his thirties with a scarf steps out of the shadows between the shelves, no longer smiling; a brown brindle boxer with a long, natural, undocked tail stands bristling between them; near the door a young maid, half hidden
 
-Jonas trat aus dem Schatten zwischen den Regalen. Keine Eile, kein Lächeln mehr.
+Mira war mitgekommen, sie hatte darauf bestanden. Doch es war nicht Mira, die Larissa im Dunkeln atmen hörte. Jonas trat aus dem Schatten zwischen den Regalen. Keine Eile, kein Lächeln mehr.
 
-Er habe lange gewartet, sagte er. Länger als sie denke. Sein Urgroßvater habe 1926 die Akte geführt. Inspektor Anton Reiter. Er habe die Dame aus Zimmer 24 nie gefunden, und er habe nie aufgehört, nach ihr zu suchen. Das Archiv sei die einzige Antwort, die die Familie Reiter nie bekommen habe. Und die einzige, die sich bezahlt mache.
+Er habe lange gewartet, sagte er. Länger als sie denke. Sein Urgroßvater habe neunzehnhundertsechsundzwanzig die Akte geführt. Inspektor Anton Reiter. Er habe die Dame aus Zimmer vierundzwanzig nie gefunden, und er habe nie aufgehört, nach ihr zu suchen. Das Archiv sei die einzige Antwort, die die Familie Reiter nie bekommen habe. Und die einzige, die sich bezahlt mache.
 
 Oben im Turm schlug die Uhr. Eins. Zwei. Bei zwölf ging ein Ruck durch das Haus, und das vierte Regal schwang auf wie eine Tür.
 
@@ -1519,7 +1519,7 @@ Larissa drehte die Ringe.
 
 **Rätsel (nur Bildschirm)**: „Öffne das Fach.“ Darunter ein Hinweis zum Weitertippen, sobald Larissa das echte Schloss geöffnet hat.
 
-In der Box: der Prägestempel, ein leerer Umschlag, Briefpapier.
+In der Box: der Prägestempel, ein leerer Umschlag, Briefpapier und eine Feder bzw. ein schöner Füller.
 
 **Anweisung (Bildschirm)**: „Lege den Stempel auf die Rückseite deines Umschlags vom ersten Dezember.“
 
@@ -1543,7 +1543,7 @@ Als sie den Stempel auf den Umschlag drückte, stupste Fanny ihren Arm an. Die P
 
 Larissa lachte. Natürlich.
 
-Albin nahm den Brief, trug ihn in das Register ein und legte ihn in das Fach mit dem Datum 24. Dezember 1926. Dann schloss er es.
+Albin nahm den Brief, trug ihn in das Register ein und legte ihn in das Fach mit dem Datum vierundzwanzigster Dezember neunzehnhundertsechsundzwanzig. Dann schloss er es.
 
 In der Lobby stand Frau Lenz am Fenster und sah hinaus in den Schnee. Als Larissa zu ihr trat, nahm sie ihre Hand.
 
@@ -1557,7 +1557,7 @@ Draußen fiel Schnee auf Wien. Und irgendwo, vor hundert Jahren, setzte sich ein
 
 > Jeder Brief in der Zeitpost wartet auf seinen Tag. Schreib deinen eigenen. Zuzustellen am 1. Dezember 2027.
 
-Larissa schreibt mit dem leeren Umschlag und dem Briefpapier aus der Box einen echten Brief an sich selbst, prägt ihn und gibt ihn dir. Du bewahrst ihn ein Jahr auf.
+Larissa schreibt mit der Feder, dem leeren Umschlag und dem Briefpapier aus der Box einen echten Brief an sich selbst, prägt ihn und gibt ihn dir. Du bewahrst ihn ein Jahr auf.
 
 ### Hinweise
 

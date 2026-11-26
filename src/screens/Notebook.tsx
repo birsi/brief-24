@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Garland, Snow } from '../components/Decor';
+import { Garland, QuillIcon, Snow } from '../components/Decor';
 import FigureList from '../components/Figures';
 import { BottomNav, NewDot, StampCard } from '../components/ui';
 import { STAMP_DAYS, TAB_LABELS, type NotebookTab } from '../game/notebook';
@@ -130,6 +130,18 @@ export default function Notebook() {
 
         {cur === 'finds' ? (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            {book.entries.has('plate') && payloads[22]?.note ? (
+              <section aria-label="Messingplatte aus dem Uhrturm" style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 18 }}>
+                <h2 style={{ fontSize: 22 }}>
+                  {isFresh('find:plate') ? <NewDot label="Neu: " style={{ marginRight: 8, verticalAlign: '0.15em' }} /> : null}
+                  Messingplatte aus dem Uhrturm
+                </h2>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 14, border: '1px solid var(--line)', background: 'var(--navy-3)', padding: 14 }}>
+                  {payloads[22].note.symbol === 'quill' ? <QuillIcon size={48} /> : null}
+                  <p style={{ margin: 0, fontStyle: 'italic', fontSize: 18, lineHeight: 1.5 }}>{payloads[22].note.text}</p>
+                </div>
+              </section>
+            ) : null}
             <h2 style={{ fontSize: 22 }}>Zimmerbelegung</h2>
             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 17 }}>
               <tbody>

@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { Ornament, Snow, Sparks } from '../components/Decor';
+import { Ornament, QuillIcon, Snow, Sparks } from '../components/Decor';
 import NotebookNews from '../components/NotebookNews';
 import { AudioPlayer, Media, StampCard, StoryText, TopBar, mediaPath } from '../components/ui';
 import { DAYS } from '../game/content';
@@ -76,6 +76,13 @@ export default function Delivered() {
       {payload.cue ? (
         <div className="card-gold" style={{ margin: '28px 16px 0', textAlign: 'center' }}>
           <p style={{ margin: 0, fontStyle: 'italic', fontSize: 20, lineHeight: 1.5 }}>{payload.cue}</p>
+        </div>
+      ) : null}
+
+      {payload.note ? (
+        <div className="card-gold" style={{ margin: '28px 16px 0', display: 'flex', alignItems: 'center', gap: 16 }}>
+          {payload.note.symbol === 'quill' ? <QuillIcon size={52} /> : null}
+          <p style={{ margin: 0, fontStyle: 'italic', fontSize: 20, lineHeight: 1.5 }}>{payload.note.text}</p>
         </div>
       ) : null}
 

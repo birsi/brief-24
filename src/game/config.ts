@@ -35,7 +35,7 @@ export const CONFIG: Record<number, DayConfig> = {
         { name: 'Jonas Reiter', text: 'Ich habe bis nach Mitternacht in der Bibliothek geschrieben.' },
         { name: 'Frau Elisabeth Lenz', text: 'Ich schlafe um neun. Immer.' },
         { name: 'Mira Novak', text: 'Um zehn hatte ich Dienstschluss. Ich bin sofort hinauf in mein Zimmer.' },
-        { name: 'Bruno Kessler', text: 'Ich habe bis Mitternacht die Küche geputzt. Allein.' },
+        { name: 'Bruno Kessler', text: 'Ich war bis halb eins in der Küche und habe aufgeräumt, wie jeden Abend.' },
       ],
     },
   },
@@ -92,7 +92,7 @@ export const CONFIG: Record<number, DayConfig> = {
   19: { question: 'Welche Aufnahme liegt im Grammophon?', placeholder: 'Nummer', widget: { type: 'hint', text: 'Bring Albins Grammophon zum Sprechen.' } },
   20: { question: 'Wer hat die Seite herausgerissen?', placeholder: 'Name' },
   21: { question: 'Welches Wort öffnet den Zylinder?' },
-  22: { question: 'Was sagt das Uhrwerk?', widget: { type: 'morse', pattern: '...- .. . .-.', src: 'morse.mp3' } },
+  22: { question: 'Was sagt das Uhrwerk?', unlocksOnSolve: ['plate'], widget: { type: 'morse', pattern: '...- .. . .-.', src: 'morse.mp3' } },
   23: { question: 'Wer hat dich hergeführt?', placeholder: 'Name', widget: { type: 'scene' } },
   24: { question: 'Wessen Bibliothek?', placeholder: 'Name', widget: { type: 'lock' } },
 };

@@ -17,7 +17,7 @@ export const TAB_LABELS: Record<NotebookTab, string> = {
 type Progress = { opened: Record<number, number>; solved: Record<number, number> };
 
 export type NotebookState = {
-  /** Unlocked notebook entries (room, morse, fraktur). */
+  /** Unlocked notebook entries (room, morse, fraktur, plate). */
   entries: Set<NotebookEntry>;
   figures: VisibleFigure[];
   /** Tabs in display order and whether they are visible. */
@@ -45,7 +45,7 @@ export function notebookState(progress: Progress, payloads: Record<number, Paylo
     figures: figures.flatMap((f) => f.notes.map((n) => `note:${n.key}`)),
     morse: entries.has('morse') ? ['tab:morse'] : [],
     fraktur: entries.has('fraktur') ? ['tab:fraktur'] : [],
-    finds: entries.has('room') ? ['tab:finds'] : [],
+    finds: [...(entries.has('room') ? ['tab:finds'] : []), ...(entries.has('plate') ? ['find:plate'] : [])],
   };
   const tabs: NotebookState['tabs'] = [
     { id: 'stamps', on: stamps.length > 0 },
@@ -71,5 +71,6 @@ export function describeNews(keys: string[], figures: VisibleFigure[]): string[]
   if (keys.includes('tab:morse')) out.push('Die Morse-Tafel');
   if (keys.includes('tab:fraktur')) out.push('Die Fraktur-Tafel');
   if (keys.includes('tab:finds')) out.push('Die Zimmerbelegung');
+  if (keys.includes('find:plate')) out.push('Die Messingplatte aus dem Uhrturm');
   return out;
 }

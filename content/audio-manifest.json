@@ -87,7 +87,7 @@
     "generated": "2026-11-07T21:01:12.369Z"
   },
   "day-05/narration": {
-    "hash": "b769fcb2e5cbbb38",
+    "hash": "0d62268c6615b222",
     "voice": "5KvpaGteYkNayiswuX2h",
     "model": "eleven_multilingual_v2",
     "seed": 24,
@@ -98,8 +98,8 @@
       "use_speaker_boost": true,
       "speed": 0.95
     },
-    "chars": 828,
-    "generated": "2026-11-07T21:01:16.354Z"
+    "chars": 823,
+    "generated": "2026-11-26T21:16:48.876Z"
   },
   "day-05/continuation": {
     "hash": "edcffa07b44f7375",
@@ -267,7 +267,7 @@
     "generated": "2026-11-07T21:11:31.727Z"
   },
   "day-11/narration": {
-    "hash": "aa9401688616a7fe",
+    "hash": "d099e916423c408d",
     "voice": "5KvpaGteYkNayiswuX2h",
     "model": "eleven_multilingual_v2",
     "seed": 24,
@@ -278,8 +278,8 @@
       "use_speaker_boost": true,
       "speed": 0.95
     },
-    "chars": 1050,
-    "generated": "2026-11-08T17:31:13.162Z"
+    "chars": 1131,
+    "generated": "2026-11-26T21:16:54.206Z"
   },
   "day-11/continuation": {
     "hash": "187faec3d937b615",
@@ -387,7 +387,7 @@
     "generated": "2026-11-07T21:11:39.956Z"
   },
   "day-15/narration": {
-    "hash": "03774ae55786df01",
+    "hash": "c1d8276049898779",
     "voice": "5KvpaGteYkNayiswuX2h",
     "model": "eleven_multilingual_v2",
     "seed": 24,
@@ -398,8 +398,8 @@
       "use_speaker_boost": true,
       "speed": 0.95
     },
-    "chars": 988,
-    "generated": "2026-11-07T21:02:12.431Z"
+    "chars": 1018,
+    "generated": "2026-11-26T21:16:58.866Z"
   },
   "day-15/continuation": {
     "hash": "8487e47e10ba8d0b",
@@ -612,7 +612,7 @@
     "generated": "2026-11-07T21:11:55.693Z"
   },
   "day-22/continuation": {
-    "hash": "9c2a9066d0e09882",
+    "hash": "f3be64253621e7fd",
     "voice": "5KvpaGteYkNayiswuX2h",
     "model": "eleven_multilingual_v2",
     "seed": 24,
@@ -623,11 +623,11 @@
       "use_speaker_boost": true,
       "speed": 0.95
     },
-    "chars": 523,
-    "generated": "2026-11-07T21:02:48.255Z"
+    "chars": 684,
+    "generated": "2026-11-26T21:17:02.147Z"
   },
   "day-23/narration": {
-    "hash": "94130e36e515f283",
+    "hash": "5c82958efb1e38a6",
     "voice": "5KvpaGteYkNayiswuX2h",
     "model": "eleven_multilingual_v2",
     "seed": 24,
@@ -638,9 +638,8 @@
       "use_speaker_boost": true,
       "speed": 0.95
     },
-    "chars": 584,
-    "generated": "2026-11-07T18:19:25.692Z",
-    "textNote": "Spoken text identical to the recording (numbers spelled out via pronunciations)"
+    "chars": 694,
+    "generated": "2026-11-26T21:17:05.335Z"
   },
   "day-23/continuation": {
     "hash": "daf2498906157073",
@@ -768,7 +767,7 @@
     "generated": "2026-11-07T20:47:00.967Z"
   },
   "day-05/voice-6": {
-    "hash": "3fc70f60239d4d51",
+    "hash": "99c86d1ea1a39b23",
     "voice": "b0JqlN5qkeuPi5BoQiHn",
     "voiceName": "Hermann – Austrian German, deep, sonorous",
     "model": "eleven_multilingual_v2",
@@ -780,8 +779,8 @@
       "use_speaker_boost": true,
       "speed": 0.95
     },
-    "chars": 51,
-    "generated": "2026-11-07T20:51:27.426Z"
+    "chars": 72,
+    "generated": "2026-11-26T21:17:06.173Z"
   },
   "day-16/sentence-1": {
     "hash": "66dc93fa0a741aa5",
