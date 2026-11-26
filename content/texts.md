@@ -791,7 +791,7 @@ Fanny schnupperte daran und wedelte.
 
 ### Hinweise
 
-1. Vergleiche Fenster, Türmchen, Schnee, Sockel, Flagge und Eingang.
+1. Vergleiche Baum, Fenster, Tür, Flagge, Stern und Sockel.
 2. Die Buchstaben ergeben ein Wort, das beschreibt, was Hartl in der Hand hält.
 3. FALSCH
 

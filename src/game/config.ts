@@ -49,7 +49,7 @@ export const CONFIG: Record<number, DayConfig> = {
         'Eine Familie im Speisesaal, alle in Festkleidung',
         'Die Fassade des Morgenstern, Fahnen über dem Portal',
         'Zwei Pagen auf der Freitreppe, lachend',
-        'Ein kleines Mädchen im Wollmantel im verschneiten Hof',
+        'Ein kleines Mädchen im Wollmantel im verschneiten Hof, neben einer Dame mit einem Boxer',
         'Ein Ball im großen Saal, unscharf vor Bewegung',
         'Der Christbaum in der Lobby, mit echten Kerzen',
       ],
