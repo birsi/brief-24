@@ -50,22 +50,28 @@ async function isolate(key, apiKey) {
   const hash = sha(readFileSync(raw));
   const manifest = existsSync(isoManifestPath) ? JSON.parse(readFileSync(isoManifestPath, 'utf8')) : {};
   if (existsSync(out) && manifest[key] === hash) return out;
-  if (!apiKey) throw new Error(`${key}: needs ELEVENLABS_API_KEY for the Voice Isolator`);
+  await isolateFile(raw, out, apiKey);
+  manifest[key] = hash;
+  writeFileSync(isoManifestPath, JSON.stringify(manifest, null, 2) + '\n');
+  return out;
+}
+
+/** Voice Isolator on any file (no caching). */
+export async function isolateFile(raw, out, apiKey) {
+  if (!apiKey) throw new Error(`${raw}: needs ELEVENLABS_API_KEY for the Voice Isolator`);
+  const id = sha(raw);
   // The isolator refuses clips under ~4.6 s: pad with silence, trim back afterwards.
   const dur = duration(raw);
-  const padded = tmp(`pad-${key.replace('/', '-')}.wav`);
+  const padded = tmp(`pad-${id}.wav`);
   ff(['-i', raw, '-af', `apad=whole_dur=${Math.max(6, dur + 0.5)}`, '-ac', '1', padded]);
   const form = new FormData();
   form.append('audio', new Blob([readFileSync(padded)], { type: 'audio/wav' }), 'voice.wav');
   const res = await fetch('https://api.elevenlabs.io/v1/audio-isolation', { method: 'POST', headers: { 'xi-api-key': apiKey }, body: form });
-  if (!res.ok) throw new Error(`${key}: audio-isolation ${res.status} ${(await res.text()).slice(0, 300)}`);
-  const got = tmp(`iso-${key.replace('/', '-')}.mp3`);
+  if (!res.ok) throw new Error(`${raw}: audio-isolation ${res.status} ${(await res.text()).slice(0, 300)}`);
+  const got = tmp(`iso-${id}.mp3`);
   writeFileSync(got, Buffer.from(await res.arrayBuffer()));
   mkdirSync(dirname(out), { recursive: true });
   ff(['-i', got, '-af', `atrim=0:${dur.toFixed(3)}`, '-ac', '1', '-b:a', '192k', out]);
-  manifest[key] = hash;
-  writeFileSync(isoManifestPath, JSON.stringify(manifest, null, 2) + '\n');
-  return out;
 }
 
 let ir;
@@ -89,8 +95,12 @@ function loudnorm(input, output) {
 
 /** Masters content/voices/raw/<key>.mp3 into <outFile>. */
 export async function master(key, outFile, apiKey) {
-  const src = settings.isolate ? await isolate(key, apiKey) : rawPath(key);
-  const roomed = tmp(`room-${key.replace('/', '-')}.wav`);
+  masterFile(settings.isolate ? await isolate(key, apiKey) : rawPath(key), outFile);
+}
+
+/** Chain, room and loudness on an (isolated) file. */
+export function masterFile(src, outFile) {
+  const roomed = tmp(`room-${sha(src)}.wav`);
   const fmt = 'aformat=channel_layouts=mono:sample_rates=44100';
   ff(['-i', src, '-i', roomIr(), '-filter_complex',
     `[0:a]${settings.chain},${fmt},asplit[d][w];[w][1:a]afir=dry=0:wet=1[r];[d][r]amix=inputs=2:weights=1 ${settings.room.mix}:normalize=0`,

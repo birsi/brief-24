@@ -721,9 +721,9 @@
     "master": "d4550ea797b43ca4"
   },
   "day-05/voice-3": {
-    "hash": "b4e33d275f1abd14",
-    "voice": "Yu7munSFUN8hbRW63pno",
-    "voiceName": "Mats Winter – warm, natural, early 30s",
+    "hash": "f5e69166b3b4e5eb",
+    "voice": "l0E9rrjDouDB5F727FDZ",
+    "voiceName": "Karl – from Vienna, Standard German with a slight Viennese tinge",
     "model": "eleven_multilingual_v2",
     "seed": 24,
     "voiceSettings": {
@@ -734,8 +734,8 @@
       "speed": 0.95
     },
     "chars": 60,
-    "generated": "2026-11-07T20:51:17.771Z",
-    "master": "14502b6ddd0f8a2c"
+    "generated": "2026-11-28T09:37:43.617Z",
+    "master": "d3f0fc265ed82fcc"
   },
   "day-05/voice-4": {
     "hash": "6093c3d7bc391ba3",
@@ -789,9 +789,9 @@
     "master": "2f4e3631e8ef9f93"
   },
   "day-16/sentence-1": {
-    "hash": "66dc93fa0a741aa5",
-    "voice": "Yu7munSFUN8hbRW63pno",
-    "voiceName": "Mats Winter – warm, natural, early 30s",
+    "hash": "f3b9cd1aa55ed61b",
+    "voice": "l0E9rrjDouDB5F727FDZ",
+    "voiceName": "Karl – from Vienna, Standard German with a slight Viennese tinge",
     "model": "eleven_multilingual_v2",
     "seed": 24,
     "voiceSettings": {
@@ -802,13 +802,13 @@
       "speed": 0.95
     },
     "chars": 110,
-    "generated": "2026-11-08T18:04:22.474Z",
-    "master": "922a91ce73e0b259"
+    "generated": "2026-11-28T09:37:44.200Z",
+    "master": "95f0818ffc9da194"
   },
   "day-16/sentence-2": {
-    "hash": "13aae43d59c93687",
-    "voice": "Yu7munSFUN8hbRW63pno",
-    "voiceName": "Mats Winter – warm, natural, early 30s",
+    "hash": "f9f79c8471efa0c1",
+    "voice": "l0E9rrjDouDB5F727FDZ",
+    "voiceName": "Karl – from Vienna, Standard German with a slight Viennese tinge",
     "model": "eleven_multilingual_v2",
     "seed": 24,
     "voiceSettings": {
@@ -819,13 +819,13 @@
       "speed": 0.95
     },
     "chars": 97,
-    "generated": "2026-11-08T18:04:23.068Z",
-    "master": "c5a8acd6b8a5c149"
+    "generated": "2026-11-28T09:37:44.695Z",
+    "master": "f4a7e512991beda4"
   },
   "day-16/sentence-3": {
-    "hash": "4b10fb479937a883",
-    "voice": "Yu7munSFUN8hbRW63pno",
-    "voiceName": "Mats Winter – warm, natural, early 30s",
+    "hash": "4ef9df156227e268",
+    "voice": "l0E9rrjDouDB5F727FDZ",
+    "voiceName": "Karl – from Vienna, Standard German with a slight Viennese tinge",
     "model": "eleven_multilingual_v2",
     "seed": 24,
     "voiceSettings": {
@@ -836,13 +836,13 @@
       "speed": 0.95
     },
     "chars": 92,
-    "generated": "2026-11-08T18:04:23.531Z",
-    "master": "193269b362aac3ab"
+    "generated": "2026-11-28T09:37:45.126Z",
+    "master": "654a956ff7a16ba0"
   },
   "day-16/sentence-4": {
-    "hash": "31ae26e46dd7105a",
-    "voice": "Yu7munSFUN8hbRW63pno",
-    "voiceName": "Mats Winter – warm, natural, early 30s",
+    "hash": "c47b3789d7111219",
+    "voice": "l0E9rrjDouDB5F727FDZ",
+    "voiceName": "Karl – from Vienna, Standard German with a slight Viennese tinge",
     "model": "eleven_multilingual_v2",
     "seed": 24,
     "voiceSettings": {
@@ -853,8 +853,8 @@
       "speed": 0.95
     },
     "chars": 68,
-    "generated": "2026-11-08T18:04:23.871Z",
-    "master": "ec78cdf26991700b"
+    "generated": "2026-11-28T09:37:45.504Z",
+    "master": "e16f76715355b0aa"
   },
   "day-19/record": {
     "hash": "43c3659460bfc6b5",
