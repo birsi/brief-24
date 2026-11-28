@@ -10,10 +10,18 @@
 //
 // Shares content/tts-settings.json (model, seed, format, voice settings) and
 // content/audio-manifest.json with scripts/tts.mjs.
+//
+// The plain ElevenLabs output is kept in content/voices/raw/; public/media gets the mastered
+// version (scripts/voice-master.mjs, settings in content/voice-master.json), so that all
+// characters sound like one recording session. Changing the mastering settings re-masters every
+// clip without generating speech again.
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { CONFIG } from '../src/game/config.ts';
 import { speakable } from './speech.mjs';
+import { hasFfmpeg, master, masterHash, rawPath } from './voice-master.mjs';
 
 const args = process.argv.slice(2);
 const dryRun = args.includes('--dry-run');
@@ -42,22 +50,31 @@ for (const [num, cfg] of Object.entries(CONFIG)) {
 }
 
 const jobs = [];
+const all = [];
 for (const { num, name, text: raw, file: fileName } of lines) {
   const c = characters[name];
   if (!c) throw new Error(`content/character-voices.json: no voice for "${name}"`);
   const voiceSettings = { ...settings.voiceSettings, ...c.voiceSettings };
   const key = `day-${String(num).padStart(2, '0')}/${fileName}`;
   const file = new URL(`../public/media/${key}.mp3`, import.meta.url);
+  const rawFile = rawPath(key);
   const text = speakable(raw, settings.pronunciations);
   const hash = createHash('sha256').update(JSON.stringify([text, c.voiceId, MODEL, voiceSettings, settings.seed, settings.outputFormat])).digest('hex').slice(0, 16);
-  if (!force && existsSync(file) && manifest[key]?.hash === hash) continue;
-  jobs.push({ key, file, text, name, voice: c, voiceSettings, hash });
+  all.push({ key, file });
+  if (!force && existsSync(rawFile) && manifest[key]?.hash === hash) continue;
+  jobs.push({ key, raw: rawFile, text, name, voice: c, voiceSettings, hash });
 }
 
 console.log(`Model ${MODEL}, seed ${settings.seed}`);
 console.log(`${jobs.length} file(s), ${jobs.reduce((n, j) => n + j.text.length, 0)} characters`);
 for (const j of jobs) console.log(`  ${j.key}.mp3  ${j.name} → ${j.voice.voice}`);
-if (dryRun || !jobs.length) process.exit(0);
+if (!hasFfmpeg()) { console.error('ffmpeg is needed for mastering the voices.'); process.exit(1); }
+const toMaster = () => all.filter(({ key, file }) => force || !existsSync(file) || manifest[key]?.master !== masterHash(key));
+if (dryRun) {
+  const m = all.filter(({ key, file }) => force || jobs.some((j) => j.key === key) || !existsSync(file) || manifest[key]?.master !== masterHash(key));
+  console.log(`${m.length} file(s) to master`);
+  process.exit(0);
+}
 
 async function synthesize(j) {
   const url = `https://api.elevenlabs.io/v1/text-to-speech/${j.voice.voiceId}?output_format=${settings.outputFormat}`;
@@ -78,11 +95,17 @@ async function synthesize(j) {
 
 for (const j of jobs) {
   const audio = await synthesize(j);
-  mkdirSync(new URL('.', j.file), { recursive: true });
-  const tmp = new URL(j.file.href + '.tmp');
-  writeFileSync(tmp, audio);
-  renameSync(tmp, j.file);
+  mkdirSync(dirname(j.raw), { recursive: true });
+  writeFileSync(`${j.raw}.tmp`, audio);
+  renameSync(`${j.raw}.tmp`, j.raw);
   manifest[j.key] = { hash: j.hash, voice: j.voice.voiceId, voiceName: j.voice.voice, model: MODEL, seed: settings.seed, voiceSettings: j.voiceSettings, chars: j.text.length, generated: new Date().toISOString() };
   saveManifest();
-  console.log(`✓ ${j.key}.mp3 (${Math.round(audio.length / 1024)} KB)`);
+  console.log(`✓ ${j.key}.mp3 spoken (${Math.round(audio.length / 1024)} KB)`);
+}
+
+for (const { key, file } of toMaster()) {
+  await master(key, fileURLToPath(file), API_KEY);
+  manifest[key] = { ...manifest[key], master: masterHash(key) };
+  saveManifest();
+  console.log(`✓ ${key}.mp3 mastered`);
 }

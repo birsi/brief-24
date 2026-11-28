@@ -700,7 +700,8 @@
       "speed": 0.95
     },
     "chars": 80,
-    "generated": "2026-11-07T20:51:02.565Z"
+    "generated": "2026-11-07T20:51:02.565Z",
+    "master": "5de154edf1fa363a"
   },
   "day-05/voice-2": {
     "hash": "a5fc607220cb80f3",
@@ -716,7 +717,8 @@
       "speed": 0.95
     },
     "chars": 94,
-    "generated": "2026-11-07T20:46:29.888Z"
+    "generated": "2026-11-07T20:46:29.888Z",
+    "master": "d4550ea797b43ca4"
   },
   "day-05/voice-3": {
     "hash": "b4e33d275f1abd14",
@@ -732,7 +734,8 @@
       "speed": 0.95
     },
     "chars": 60,
-    "generated": "2026-11-07T20:51:17.771Z"
+    "generated": "2026-11-07T20:51:17.771Z",
+    "master": "14502b6ddd0f8a2c"
   },
   "day-05/voice-4": {
     "hash": "6093c3d7bc391ba3",
@@ -748,7 +751,8 @@
       "speed": 0.95
     },
     "chars": 27,
-    "generated": "2026-11-07T20:53:38.175Z"
+    "generated": "2026-11-07T20:53:38.175Z",
+    "master": "83b82e45a2a074b2"
   },
   "day-05/voice-5": {
     "hash": "f30e5b5281880e81",
@@ -764,7 +768,8 @@
       "speed": 0.95
     },
     "chars": 70,
-    "generated": "2026-11-07T20:47:00.967Z"
+    "generated": "2026-11-07T20:47:00.967Z",
+    "master": "c780c3c2db1ec5dd"
   },
   "day-05/voice-6": {
     "hash": "99c86d1ea1a39b23",
@@ -780,7 +785,8 @@
       "speed": 0.95
     },
     "chars": 72,
-    "generated": "2026-11-26T21:17:06.173Z"
+    "generated": "2026-11-26T21:17:06.173Z",
+    "master": "2f4e3631e8ef9f93"
   },
   "day-16/sentence-1": {
     "hash": "66dc93fa0a741aa5",
@@ -796,7 +802,8 @@
       "speed": 0.95
     },
     "chars": 110,
-    "generated": "2026-11-08T18:04:22.474Z"
+    "generated": "2026-11-08T18:04:22.474Z",
+    "master": "922a91ce73e0b259"
   },
   "day-16/sentence-2": {
     "hash": "13aae43d59c93687",
@@ -812,7 +819,8 @@
       "speed": 0.95
     },
     "chars": 97,
-    "generated": "2026-11-08T18:04:23.068Z"
+    "generated": "2026-11-08T18:04:23.068Z",
+    "master": "c5a8acd6b8a5c149"
   },
   "day-16/sentence-3": {
     "hash": "4b10fb479937a883",
@@ -828,7 +836,8 @@
       "speed": 0.95
     },
     "chars": 92,
-    "generated": "2026-11-08T18:04:23.531Z"
+    "generated": "2026-11-08T18:04:23.531Z",
+    "master": "193269b362aac3ab"
   },
   "day-16/sentence-4": {
     "hash": "31ae26e46dd7105a",
@@ -844,7 +853,8 @@
       "speed": 0.95
     },
     "chars": 68,
-    "generated": "2026-11-08T18:04:23.871Z"
+    "generated": "2026-11-08T18:04:23.871Z",
+    "master": "ec78cdf26991700b"
   },
   "day-19/record": {
     "hash": "43c3659460bfc6b5",

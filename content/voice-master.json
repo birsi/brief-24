@@ -1,0 +1,8 @@
+{
+  "_comment": "Mastering of the character voices (npm run tts:voices): ElevenLabs Voice Isolator, then the same chain and the same small room for every voice, then loudness to the narration's level. Changing anything here re-masters all clips; the isolator is only called again when a raw recording changes.",
+  "isolate": true,
+  "targetLufs": -20,
+  "truePeak": -1.5,
+  "chain": "highpass=f=80,acompressor=threshold=-24dB:ratio=2.5:attack=8:release=120:makeup=2,deesser=i=0.3",
+  "room": { "seconds": 0.32, "lowpassHz": 4500, "highpassHz": 200, "predelayMs": 12, "seed": 5, "mix": 0.18 }
+}
