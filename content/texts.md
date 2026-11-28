@@ -12,7 +12,7 @@ Jeder Tag hat dieselben Bausteine. Rätsel und Lösungen folgen der Rätsel-Matr
 - **App – Fortsetzung (Audio)**: erscheint nach der richtigen Lösung, mit **Bild Auflösung** oder an besonderen Tagen einem **Video Auflösung**. Wird ebenfalls vorgelesen.
 - **Hinweise**: drei Stufen, die letzte ist die Lösung.
 
-**Bilder und Videos**: Jeder Tag hat zwei Prompts, Erzählung und Auflösung, jeweils mit dem Stil-Block aus dem Kickoff-Dokument. Das Erzählbild darf nichts verraten. Das Auflösungsbild zeigt, was die Lösung freigibt. Für Video-Tage dient das Auflösungsbild als Startbild für Bild-zu-Video, 5–10 Sekunden, ohne Ton (das Audio kommt aus der Fortsetzung).
+**Bilder und Videos**: Jeder Tag hat zwei Prompts, Erzählung und Auflösung, jeweils mit dem Stil-Block aus dem Kickoff-Dokument. Das Erzählbild darf nichts verraten. Das Auflösungsbild zeigt, was die Lösung freigibt. Für Video-Tage dient das Auflösungsbild als Startbild für Bild-zu-Video: Seedance 2.0, 1080p, 16:9, 10–15 Sekunden, ohne Ton (das Audio kommt aus der Fortsetzung). Die App spielt das Video stumm in Schleife, solange die Fortsetzung läuft (40–110 Sekunden). Wo es passt, ist das Endbild dasselbe wie das Startbild, damit die Schleife ohne Sprung läuft. Ruhige, langsame Bewegung, keine schnellen Schnitte.
 
 **Vorgeschlagene Video-Tage**: 2 (die Kugel schneit von selbst), 12 (die Replik), 20 (Jonas’ Twist), 22 (Uhrwerk), 24 (Finale).
 
@@ -149,7 +149,7 @@ Die App merkt sich die Belegung im Notizbuch: Lenz 7, Baustelle 12, Reiter 19, L
 
 ### App – Fortsetzung (Audio)
 
-**Video Auflösung** (Vorschlag): Startbild: night, over the shoulder of a woman leaning on the gallery railing of a grand hotel, looking down into the dark lobby: an antique snow globe with a miniature grand hotel inside stands on a velvet cushion in a glass display case, faint gold glow, nobody near it. Bewegung: im Inneren beginnt es langsam zu schneien, obwohl niemand die Kugel berührt. Kamera steht still.
+**Video Auflösung** (Vorschlag): Startbild: night, over the shoulder of a woman leaning on the gallery railing of a grand hotel, looking down into the dark lobby: an antique snow globe with a miniature grand hotel inside stands on a velvet cushion in a glass display case, faint gold glow, nobody near it. Bewegung: Kamera steht still. Nach einem ruhigen Moment beginnt es im Inneren der Kugel langsam zu schneien, obwohl niemand sie berührt. Die Flocken wirbeln sanft um das Miniaturhotel, das goldene Licht pulsiert leise. Dann werden sie langsamer und sinken zu Boden, bis die Kugel wieder klar und still ist wie am Anfang. Die Frau an der Brüstung bewegt sich kaum, nur ein leichtes Atmen. **Länge**: 12 s. **Endbild**: dasselbe wie das Startbild (nahtlose Schleife).
 
 „24“, sagte Albin leise und legte einen schweren Messingschlüssel auf den Tresen.
 
@@ -773,7 +773,7 @@ Sie sah genauer hin.
 
 ### App – Fortsetzung (Audio)
 
-**Video Auflösung** (Vorschlag): Startbild: on the steps of a dimly lit hotel staircase two nearly identical antique snow globes with miniature hotels stand side by side, one still half in a wooden crate filled with wood wool, a woman holds an old photograph of a snow globe next to them; beside them a well-groomed man in his fifties in a long dark coat sits on the steps, head bowed, laughing joylessly. Bewegung: Kamera fährt langsam an der rechten Kugel vorbei, Schnitt auf eine Hotelzimmertür, unter der ein brauner Umschlag mit verblasstem Stempel durchgeschoben wird, Flurlicht fällt herein, ein Boxer schnuppert daran und wedelt.
+**Video Auflösung** (Vorschlag): Startbild: on the steps of a dimly lit hotel staircase two nearly identical antique snow globes with miniature hotels stand side by side, one still half in a wooden crate filled with wood wool, a woman holds an old photograph of a snow globe next to them; beside them a well-groomed man in his fifties in a long dark coat sits on the steps, head bowed, laughing joylessly. Bewegung: Kamera gleitet langsam die Treppe entlang an den beiden Kugeln vorbei, in der rechten treibt ein letzter Rest Schnee, der Mann hebt kurz den Kopf und senkt ihn wieder. Ein einziger ruhiger Schnitt: eine Hotelzimmertür von innen im Halbdunkel, langsam wird ein brauner Umschlag mit verblasstem Stempel unter der Tür durchgeschoben, ein Streifen Flurlicht fällt herein, ein brauner gestromter Boxer mit langer, natürlicher Rute tritt heran, schnuppert daran und wedelt. Die Einstellung bleibt am Ende ruhig auf Umschlag und Hund stehen. **Länge**: 12 s. **Endbild**: der Umschlag im Lichtstreifen vor der Tür, der Boxer daneben (keine Schleife nötig, das Video hat ohnehin einen Schnitt).
 
 Hartl setzte sich auf die Stufen und lachte, ohne Freude.
 
@@ -1275,7 +1275,7 @@ Larissa kannte diesen Riss. Sie hatte die andere Hälfte gesehen, an ihrem viert
 
 ### App – Fortsetzung (Audio)
 
-**Video Auflösung** (Vorschlag): Startbild: the two halves of a torn ledger page joined on a library table, the line about Reiter now readable, the silhouette of a man with a scarf reflected in the dark window behind. Bewegung: Kamera hebt sich langsam vom Papier zum Fenster, die Spiegelung bekommt Schärfe.
+**Video Auflösung** (Vorschlag): Startbild: the two halves of a torn ledger page joined on a library table, the line about Reiter now readable, the silhouette of a man with a scarf reflected in the dark window behind. Bewegung: Kerzenlicht flackert über das Papier. Die Kamera hebt sich langsam vom Papier zum dunklen Fenster, die Spiegelung des Mannes mit Schal wird scharf, er steht reglos und sieht herein, draußen fällt Schnee. Dann verschwimmt die Spiegelung wieder im Kerzenschein, und die Kamera senkt sich langsam zurück auf das Papier. **Länge**: 12 s. **Endbild**: dasselbe wie das Startbild (nahtlose Schleife).
 
 Eingesehen am 30. November. Einen Tag bevor der Page an ihrer Tür geklingelt hatte.
 
@@ -1401,7 +1401,7 @@ Zuerst geschah nichts. Dann ein Ruck, ein Seufzen von altem Metall. Und das Uhrw
 
 ### App – Fortsetzung (Audio)
 
-**Video Auflösung** (Vorschlag): Startbild: inside a clock tower, giant brass and iron gears, a tiny ornate key in a small lock at the centre, behind it a milky clock face with snowy Vienna. Bewegung: die Zahnräder setzen sich langsam in Bewegung, die Zeiger hinter dem Zifferblatt rücken von zwölf weiter, hinter dem vierten Zahnrad springt eine kleine Klappe auf und eine Messingplatte mit einer eingravierten Feder schimmert, Schneeflocken treiben vorbei.
+**Video Auflösung** (Vorschlag): Startbild: inside a clock tower, giant brass and iron gears, a tiny ornate key in a small lock at the centre, behind it a milky clock face with snowy Vienna. Bewegung: Stille, nur Schneeflocken treiben hinter dem Zifferblatt vorbei. Der kleine Schlüssel dreht sich, die Zahnräder setzen sich langsam und schwer in Bewegung, die Zeiger hinter dem Zifferblatt rücken von zwölf weiter. Die Kamera fährt langsam auf das vierte Zahnrad zu, dahinter springt eine kleine Klappe auf, eine Messingplatte mit einer eingravierten Feder schimmert im Licht. Die Zahnräder laufen ruhig weiter, die Kamera bleibt auf der Platte. **Länge**: 12 s. **Endbild**: die offene Klappe mit der Messingplatte und der Feder, Zahnräder im Hintergrund.
 
 Vier.
 
@@ -1531,7 +1531,7 @@ In der Box: der Prägestempel, ein leerer Umschlag, Briefpapier und eine Feder b
 
 ### App – Fortsetzung (Audio)
 
-**Video Auflösung** (Finale): Startbild: a small writing desk in a candle-lit archive of brass compartments, a freshly written letter in an envelope whose blind-embossed mark slips off the edge of the paper, a feather pen, an embossing stamp, a brown brindle boxer with a long, natural, undocked tail resting its head on the desk. Bewegung: die Kamera fährt langsam zurück, aus dem Archiv durch die Bibliothek in die Lobby, wo in der Vitrine die Kugel von selbst zu schneien beginnt, dann durch das Fenster hinaus, bis das ganze Hotel im verschneiten Wien bei Nacht zu sehen ist.
+**Video Auflösung** (Finale): Startbild: a small writing desk in a candle-lit archive of brass compartments, a freshly written letter in an envelope whose blind-embossed mark slips off the edge of the paper, a feather pen, an embossing stamp, a brown brindle boxer with a long, natural, undocked tail resting its head on the desk. Bewegung: Kerzen flackern, der Boxer blinzelt und wedelt einmal mit der Rute. Dann fährt die Kamera in einer einzigen ruhigen, durchgehenden Fahrt zurück, ohne Schnitt: aus dem Archiv durch die Bibliothek mit den hohen Regalen in die dunkle Lobby, wo in der Vitrine die Kugel von selbst zu schneien beginnt, dann durch das hohe Fenster hinaus in die Schneenacht, bis das ganze Hotel mit seinen warm erleuchteten Fenstern im verschneiten Wien zu sehen ist. Die letzten Sekunden bleibt das Bild ruhig, nur der Schnee fällt. **Länge**: 15 s. **Endbild**: das ganze Hotel Morgenstern von außen, verschneites Wien bei Nacht.
 
 Aus der Bibliothek von Larissa Birsak.
 
