@@ -705,7 +705,11 @@ Auf dem Boden lagen frische Krümel von Schnee. Fanny schnaufte und zog. Sie fol
 
 Albin musste diesen Ort gekannt haben. Er hatte ihr den Weg aufgeschrieben, als hätte er gewusst, dass Hartl hierher fliehen würde.
 
-Auf dem untersten Regal lag ein zusammengefalteter Zettel. Oben auf dem Papier ein kleines goldenes Wappen, das ihr bekannt vorkam. Sie wusste nur nicht mehr, woher. Darunter neun Zeilen Zahlen, manche mit drei Gliedern, manche mit vier. Und in der Ecke ein kleines goldenes Zeichen, eine Glocke. Keine Kirchenglocke, sondern eine kleine Tischglocke, wie Bruno sie nebenan schlug, wenn ein Gericht fertig war. Durch die offene Tür sah Larissa das Küchenregal mit Brunos fleckigen Kochbüchern. Wenn es ein Buch mit dieser Glocke gab, dann nicht in der Bibliothek. Es war dort zu finden. „Bruno schimpft seit Tagen, dass jemand an seinen Kochbüchern war“, flüsterte Mira. Hartl hatte seine Nachricht also mit einem davon verschlüsselt. Seite, Zeile, Wort. Und wo ein Wort im Kochbuch fehlte, nur ein einzelner Buchstabe daraus. Ohne das richtige Buch waren es bloß Zahlen. Larissa steckte den Zettel ein. Sie musste das Buch mit der Glocke finden.
+Auf dem untersten Regal lag ein zusammengefalteter Zettel. Oben auf dem Papier ein kleines goldenes Wappen, das ihr bekannt vorkam. Sie wusste nur nicht mehr, woher. Darunter neun Zeilen Zahlen, manche mit drei Gliedern, manche mit vier. Und in der Ecke ein kleines goldenes Zeichen, eine Glocke.
+
+Keine Kirchenglocke, sondern eine kleine Tischglocke, wie Bruno sie nebenan schlug, wenn ein Gericht fertig war. Durch die offene Tür sah Larissa das Küchenregal mit Brunos fleckigen Kochbüchern. Wenn es ein Buch mit dieser Glocke gab, dann nicht in der Bibliothek. Es musste dort stehen.
+
+„Bruno schimpft seit Tagen, dass jemand an seinen Kochbüchern war“, flüsterte Mira. Hartl hatte seine Nachricht also mit einem davon verschlüsselt. Seite, Zeile, Wort. Und wo ein Wort im Kochbuch fehlte, nur ein einzelner Buchstabe daraus. Ohne das richtige Buch waren es bloß Zahlen. Larissa steckte den Zettel ein. Sie musste das Buch mit der Glocke finden.
 
 **Eingabe**: „Was hat Hartl anfertigen lassen?“ → **REPLIK**
 
