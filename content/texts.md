@@ -691,7 +691,7 @@ Auf dem Teppich lag ein Streifen Papier. Vier Zeilen, in Albins Schrift.
 
 > Wo nasse Stiefel Ruhe finden, wo Schnürsenkel sich still verbinden, bei jedem Kommen, jedem Gehen, dort wirst du Hartls Zettel sehen.
 
-**Hartls Zettel (im Schuhschrank)**: cremefarbenes Notizpapier mit dem goldenen Wappen von Dornbach (Turm zwischen zwei Sternen). Darauf das Symbol von Buch 2 und vier Zahlentripel im Format Seite – Zeile – Wort. Die vier Wörter ergeben „Die Replik ist fertig“. Die Tripel erstellst du aus dem echten Buch 2.
+**Hartls Zettel (im Schuhschrank)**: cremefarbenes Notizpapier mit dem goldenen Wappen von Dornbach (Turm zwischen zwei Sternen). Darauf das Symbol von Buch 2 (Glocke) und neun Zeilen für Zahlen, mit den Spaltenüberschriften SEITE, ZEILE, WORT, BUCHST. Buch 2 ist ein Kochbuch aus eurer Kommode. Zeilen 1, 8 und 9 haben drei Felder (Seite – Zeile – Wort) für „Die“, „ist“ und „fertig“. Zeilen 2 bis 7 haben vier Felder (Seite – Zeile – Wort – Buchstabe) für die Buchstaben R, E, P, L, I, K, weil „Replik“ in keinem Kochbuch steht. Zusammen ergibt das „Die Replik ist fertig“. Die Zahlen trägst du von Hand aus dem echten Kochbuch ein.
 
 ### App – Erzählung (Audio)
 
@@ -701,11 +701,11 @@ Mira wusste, wo man im Morgenstern verschwinden konnte. Hinter einer Tapetentür
 
 Hier sei früher das Frühstück auf die Zimmer gebracht worden, flüsterte Mira. Heute benutze ihn niemand mehr. Fast niemand.
 
-Auf dem Boden lagen frische Krümel von Schnee. Fanny schnaufte und zog. Sie folgten dem Gang bis zu einer niedrigen Kammer, in der früher die Stiefel der Gäste geputzt worden waren. Bürsten, Wichse, eine Reihe leerer Holzregale.
+Auf dem Boden lagen frische Krümel von Schnee. Fanny schnaufte und zog. Sie folgten dem Gang bis zu einer niedrigen Kammer gleich neben der Küche, in der früher die Stiefel der Gäste geputzt worden waren. Bürsten, Wichse, eine Reihe leerer Holzregale.
 
 Albin musste diesen Ort gekannt haben. Er hatte ihr den Weg aufgeschrieben, als hätte er gewusst, dass Hartl hierher fliehen würde.
 
-Auf dem untersten Regal lag ein zusammengefalteter Zettel. Oben auf dem Papier ein kleines goldenes Wappen, das ihr bekannt vorkam. Sie wusste nur nicht mehr, woher. Darunter Zahlen, sonst nichts. Und in der Ecke ein kleines goldenes Zeichen, eine Glocke. Dieselbe Art Zeichen wie die Mondsichel auf dem Buchrücken in der Bibliothek. Irgendwo musste es ein Buch mit dieser Glocke geben.
+Auf dem untersten Regal lag ein zusammengefalteter Zettel. Oben auf dem Papier ein kleines goldenes Wappen, das ihr bekannt vorkam. Sie wusste nur nicht mehr, woher. Darunter neun Zeilen Zahlen, manche mit drei Gliedern, manche mit vier. Und in der Ecke ein kleines goldenes Zeichen, eine Glocke. Keine Kirchenglocke, sondern eine kleine Tischglocke, wie Bruno sie nebenan schlug, wenn ein Gericht fertig war. Durch die offene Tür sah Larissa das Küchenregal mit Brunos fleckigen Kochbüchern. Wenn es ein Buch mit dieser Glocke gab, dann nicht in der Bibliothek. Es war dort zu finden. „Bruno schimpft seit Tagen, dass jemand an seinen Kochbüchern war“, flüsterte Mira. Hartl hatte seine Nachricht also mit einem davon verschlüsselt. Seite, Zeile, Wort. Und wo ein Wort im Kochbuch fehlte, nur ein einzelner Buchstabe daraus. Ohne das richtige Buch waren es bloß Zahlen. Larissa steckte den Zettel ein. Sie musste das Buch mit der Glocke finden.
 
 **Eingabe**: „Was hat Hartl anfertigen lassen?“ → **REPLIK**
 
@@ -726,12 +726,12 @@ Morgen, dachte Larissa. Morgen Nacht wird er es wieder versuchen.
 ### Hinweise
 
 1. Wo stehen bei euch Schuhe und Stiefel?
-2. Die Zahlen sind Seite, Zeile und Wort in dem Buch mit dem Zeichen.
+2. Die Glocke ruft zu Tisch: Das Buch mit dem Zeichen steht bei euren Kochbüchern. Drei Zahlen sind Seite, Zeile und Wort. Bei vier Zahlen nimmst du aus diesem Wort nur den Buchstaben an der vierten Stelle.
 3. REPLIK
 
 ### Vorbereitung
 
-Wappen-Zettel mit Tripeln in den Schuhschrank. Symbol auf den Rücken von Buch 2.
+Buch 2 ist ein Kochbuch aus der Kommode. Am Vorabend die Glocke auf seinen Rücken kleben. Hartls Zettel von Hand ausfüllen (drei Zahlen für Die, ist, fertig, vier Zahlen für R, E, P, L, I, K), jede Zeile einmal nachschlagen, dann in den Schuhschrank legen.
 
 ## Tag 12 – Die Replik
 

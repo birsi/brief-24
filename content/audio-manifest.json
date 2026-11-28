@@ -267,7 +267,7 @@
     "generated": "2026-11-07T21:11:31.727Z"
   },
   "day-11/narration": {
-    "hash": "d099e916423c408d",
+    "hash": "60c1b2e10daddb80",
     "voice": "5KvpaGteYkNayiswuX2h",
     "model": "eleven_multilingual_v2",
     "seed": 24,
@@ -278,8 +278,8 @@
       "use_speaker_boost": true,
       "speed": 0.95
     },
-    "chars": 1131,
-    "generated": "2026-11-26T21:16:54.206Z"
+    "chars": 1713,
+    "generated": "2026-11-28T09:09:10.684Z"
   },
   "day-11/continuation": {
     "hash": "187faec3d937b615",
