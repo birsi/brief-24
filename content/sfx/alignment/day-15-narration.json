@@ -1,15 +1,15 @@
 {
-  "hash": "7be690de3afde73e",
-  "loss": 0.5910365905761719,
+  "hash": "903848806e5a7615",
+  "loss": 0.4737522051172349,
   "words": [
     {
       "text": "Der",
       "start": 0.12,
-      "end": 0.32
+      "end": 0.28
     },
     {
       "text": " ",
-      "start": 0.32,
+      "start": 0.28,
       "end": 0.36
     },
     {
@@ -30,21 +30,21 @@
     {
       "text": " ",
       "start": 1.08,
-      "end": 1.14
+      "end": 1.16
     },
     {
       "text": "so",
-      "start": 1.14,
+      "start": 1.16,
       "end": 1.34
     },
     {
       "text": " ",
       "start": 1.34,
-      "end": 1.4
+      "end": 1.42
     },
     {
       "text": "still,",
-      "start": 1.48,
+      "start": 1.42,
       "end": 1.74
     },
     {
@@ -70,26 +70,26 @@
     {
       "text": " ",
       "start": 2.54,
-      "end": 2.58
+      "end": 2.6
     },
     {
       "text": "ihren",
-      "start": 2.58,
-      "end": 2.88
+      "start": 2.6,
+      "end": 2.86
     },
     {
       "text": " ",
-      "start": 2.88,
+      "start": 2.86,
       "end": 2.98
     },
     {
       "text": "eigenen",
       "start": 2.98,
-      "end": 3.46
+      "end": 3.44
     },
     {
       "text": " ",
-      "start": 3.46,
+      "start": 3.44,
       "end": 3.58
     },
     {
@@ -135,11 +135,11 @@
     {
       "text": "Kuppel",
       "start": 5.58,
-      "end": 5.96
+      "end": 5.92
     },
     {
       "text": " ",
-      "start": 5.96,
+      "start": 5.92,
       "end": 6.04
     },
     {
@@ -285,11 +285,11 @@
     {
       "text": "das",
       "start": 10.96,
-      "end": 11.14
+      "end": 11.12
     },
     {
       "text": " ",
-      "start": 11.14,
+      "start": 11.12,
       "end": 11.18
     },
     {
@@ -310,11 +310,11 @@
     {
       "text": " ",
       "start": 12.38,
-      "end": 12.42
+      "end": 12.44
     },
     {
       "text": "Leder",
-      "start": 12.42,
+      "start": 12.44,
       "end": 12.72
     },
     {
@@ -330,16 +330,16 @@
     {
       "text": " ",
       "start": 13.32,
-      "end": 13.321
+      "end": 13.9
     },
     {
       "text": "Rücken",
       "start": 13.9,
-      "end": 14.22
+      "end": 14.2
     },
     {
       "text": " ",
-      "start": 14.22,
+      "start": 14.2,
       "end": 14.28
     },
     {
@@ -360,7 +360,7 @@
     {
       "text": " ",
       "start": 14.82,
-      "end": 14.821
+      "end": 15.54
     },
     {
       "text": "seit",
@@ -375,11 +375,11 @@
     {
       "text": "Jahrhunderten.",
       "start": 15.78,
-      "end": 16.48
+      "end": 16.5
     },
     {
       "text": "\r",
-      "start": 16.48,
+      "start": 16.5,
       "end": 17.06
     },
     {
@@ -389,22 +389,22 @@
     },
     {
       "text": "\r",
-      "start": 17.061,
-      "end": 17.08
+      "start": 17.06,
+      "end": 17.061
     },
     {
       "text": "\n",
-      "start": 17.08,
-      "end": 17.1
+      "start": 17.061,
+      "end": 17.12
     },
     {
       "text": "Fanni",
-      "start": 17.1,
-      "end": 17.58
+      "start": 17.12,
+      "end": 17.56
     },
     {
       "text": " ",
-      "start": 17.58,
+      "start": 17.56,
       "end": 17.62
     },
     {
@@ -460,11 +460,11 @@
     {
       "text": "Portier,",
       "start": 19.6,
-      "end": 20.28
+      "end": 20.26
     },
     {
       "text": " ",
-      "start": 20.28,
+      "start": 20.26,
       "end": 20.36
     },
     {
@@ -515,12 +515,12 @@
     {
       "text": "\r",
       "start": 22.1,
-      "end": 22.64
+      "end": 22.12
     },
     {
       "text": "\n",
-      "start": 22.64,
-      "end": 22.641000000000002
+      "start": 22.12,
+      "end": 22.64
     },
     {
       "text": "\r",
@@ -555,11 +555,11 @@
     {
       "text": "des",
       "start": 23.24,
-      "end": 23.46
+      "end": 23.44
     },
     {
       "text": " ",
-      "start": 23.46,
+      "start": 23.44,
       "end": 23.52
     },
     {
@@ -584,7 +584,7 @@
     },
     {
       "text": "ein",
-      "start": 24.74,
+      "start": 24.72,
       "end": 24.88
     },
     {
@@ -625,11 +625,11 @@
     {
       "text": "benutzt.",
       "start": 26.7,
-      "end": 27.44
+      "end": 27.32
     },
     {
       "text": " ",
-      "start": 27.44,
+      "start": 27.32,
       "end": 28
     },
     {
@@ -645,11 +645,11 @@
     {
       "text": "blätterte",
       "start": 28.52,
-      "end": 29
+      "end": 28.98
     },
     {
       "text": " ",
-      "start": 29,
+      "start": 28.98,
       "end": 29.04
     },
     {
@@ -670,11 +670,11 @@
     {
       "text": " ",
       "start": 29.72,
-      "end": 30.28
+      "end": 30.3
     },
     {
       "text": "Hochzeiten,",
-      "start": 30.28,
+      "start": 30.3,
       "end": 31.1
     },
     {
@@ -685,21 +685,21 @@
     {
       "text": "Kaiserbesuche.",
       "start": 31.56,
-      "end": 32.56
+      "end": 32.479
     },
     {
       "text": " ",
-      "start": 32.56,
+      "start": 32.479,
       "end": 32.98
     },
     {
       "text": "Dann,",
       "start": 32.98,
-      "end": 33.24
+      "end": 33.22
     },
     {
       "text": " ",
-      "start": 33.24,
+      "start": 33.22,
       "end": 33.3
     },
     {
@@ -744,7 +744,7 @@
     },
     {
       "text": "ihr",
-      "start": 35.58,
+      "start": 35.56,
       "end": 35.66
     },
     {
@@ -755,877 +755,927 @@
     {
       "text": "etwas",
       "start": 35.74,
-      "end": 36.02
+      "end": 36
     },
     {
       "text": " ",
-      "start": 36.02,
-      "end": 36.08
+      "start": 36,
+      "end": 36.06
     },
     {
       "text": "in",
-      "start": 36.08,
-      "end": 36.16
+      "start": 36.06,
+      "end": 36.12
     },
     {
       "text": " ",
-      "start": 36.16,
-      "end": 36.18
+      "start": 36.12,
+      "end": 36.14
     },
     {
       "text": "den",
-      "start": 36.18,
+      "start": 36.14,
+      "end": 36.32
+    },
+    {
+      "text": " ",
+      "start": 36.32,
       "end": 36.38
     },
     {
-      "text": " ",
-      "start": 36.38,
-      "end": 36.42
-    },
-    {
       "text": "Schoß.",
-      "start": 36.42,
-      "end": 36.86
+      "start": 36.38,
+      "end": 36.8
     },
     {
       "text": "\r",
-      "start": 36.86,
-      "end": 37.42
+      "start": 36.8,
+      "end": 37.3
     },
     {
       "text": "\n",
-      "start": 37.42,
-      "end": 37.421
+      "start": 37.3,
+      "end": 37.300999999999995
     },
     {
       "text": "\r",
-      "start": 37.421,
+      "start": 37.300999999999995,
+      "end": 37.32
+    },
+    {
+      "text": "\n",
+      "start": 37.32,
+      "end": 37.321
+    },
+    {
+      "text": "Ein",
+      "start": 37.34,
       "end": 37.44
     },
     {
-      "text": "\n",
-      "start": 37.44,
-      "end": 37.46
-    },
-    {
-      "text": "Ein",
-      "start": 37.46,
-      "end": 37.58
-    },
-    {
       "text": " ",
-      "start": 37.58,
-      "end": 37.62
+      "start": 37.44,
+      "end": 37.48
     },
     {
       "text": "Blatt",
-      "start": 37.62,
-      "end": 37.86
+      "start": 37.48,
+      "end": 37.72
     },
     {
       "text": " ",
-      "start": 37.86,
-      "end": 37.92
+      "start": 37.72,
+      "end": 37.8
     },
     {
       "text": "aus",
-      "start": 37.92,
+      "start": 37.8,
+      "end": 38.04
+    },
+    {
+      "text": " ",
+      "start": 38.04,
       "end": 38.1
     },
     {
-      "text": " ",
-      "start": 38.1,
-      "end": 38.16
-    },
-    {
       "text": "dünnem",
-      "start": 38.16,
-      "end": 38.42
+      "start": 38.1,
+      "end": 38.36
     },
     {
       "text": " ",
-      "start": 38.42,
-      "end": 38.46
+      "start": 38.36,
+      "end": 38.4
     },
     {
       "text": "Karton,",
-      "start": 38.46,
-      "end": 39.06
+      "start": 38.4,
+      "end": 38.98
     },
     {
       "text": " ",
-      "start": 39.06,
-      "end": 39.38
+      "start": 38.98,
+      "end": 39.3
     },
     {
       "text": "mit",
-      "start": 39.38,
-      "end": 39.62
+      "start": 39.3,
+      "end": 39.48
     },
     {
       "text": " ",
-      "start": 39.62,
-      "end": 39.68
+      "start": 39.48,
+      "end": 39.56
     },
     {
       "text": "kleinen",
-      "start": 39.68,
-      "end": 40.06
+      "start": 39.56,
+      "end": 39.92
     },
     {
       "text": " ",
-      "start": 40.06,
-      "end": 40.12
+      "start": 39.92,
+      "end": 39.98
     },
     {
       "text": "rechteckigen",
-      "start": 40.12,
-      "end": 40.76
+      "start": 39.98,
+      "end": 40.6
     },
     {
       "text": " ",
-      "start": 40.76,
-      "end": 40.82
+      "start": 40.6,
+      "end": 40.68
     },
     {
       "text": "Fenstern,",
-      "start": 40.82,
-      "end": 41.4
+      "start": 40.68,
+      "end": 41.2
     },
     {
       "text": " ",
-      "start": 41.4,
-      "end": 41.86
+      "start": 41.2,
+      "end": 41.64
     },
     {
       "text": "wie",
-      "start": 41.86,
-      "end": 41.92
+      "start": 41.64,
+      "end": 41.72
     },
     {
       "text": " ",
-      "start": 41.92,
-      "end": 41.98
+      "start": 41.72,
+      "end": 41.76
     },
     {
       "text": "eine",
-      "start": 41.98,
-      "end": 42.14
+      "start": 41.76,
+      "end": 41.96
     },
     {
       "text": " ",
-      "start": 42.14,
-      "end": 42.26
+      "start": 41.96,
+      "end": 42.12
     },
     {
       "text": "Maske",
-      "start": 42.26,
-      "end": 42.64
+      "start": 42.12,
+      "end": 42.44
     },
     {
       "text": " ",
-      "start": 42.64,
-      "end": 42.68
+      "start": 42.44,
+      "end": 42.48
     },
     {
       "text": "für",
-      "start": 42.68,
-      "end": 42.86
+      "start": 42.48,
+      "end": 42.62
     },
     {
       "text": " ",
-      "start": 42.86,
-      "end": 42.9
+      "start": 42.62,
+      "end": 42.7
     },
     {
       "text": "Buchstaben.",
-      "start": 42.9,
-      "end": 43.68
+      "start": 42.7,
+      "end": 43.34
     },
     {
       "text": " ",
-      "start": 43.68,
-      "end": 44.44
+      "start": 43.34,
+      "end": 44.1
     },
     {
       "text": "Und",
-      "start": 44.44,
-      "end": 44.72
+      "start": 44.1,
+      "end": 44.36
     },
     {
       "text": " ",
-      "start": 44.72,
-      "end": 44.8
+      "start": 44.36,
+      "end": 44.42
     },
     {
       "text": "in",
-      "start": 44.8,
-      "end": 44.86
+      "start": 44.42,
+      "end": 44.48
     },
     {
       "text": " ",
-      "start": 44.86,
-      "end": 44.9
+      "start": 44.48,
+      "end": 44.5
     },
     {
       "text": "der",
-      "start": 44.9,
-      "end": 45.04
+      "start": 44.5,
+      "end": 44.64
     },
     {
       "text": " ",
-      "start": 45.04,
-      "end": 45.1
+      "start": 44.64,
+      "end": 44.72
     },
     {
       "text": "Ecke",
-      "start": 45.1,
-      "end": 45.7
+      "start": 44.72,
+      "end": 45.36
     },
     {
       "text": " ",
-      "start": 45.7,
-      "end": 45.78
+      "start": 45.36,
+      "end": 45.46
     },
     {
-      "text": "dasselbe",
-      "start": 45.78,
-      "end": 46.32
-    },
-    {
-      "text": " ",
-      "start": 46.32,
-      "end": 46.38
-    },
-    {
-      "text": "goldene",
-      "start": 46.38,
-      "end": 46.84
+      "text": "ein",
+      "start": 45.46,
+      "end": 45.62
     },
     {
       "text": " ",
-      "start": 46.84,
-      "end": 46.98
+      "start": 45.62,
+      "end": 45.68
+    },
+    {
+      "text": "kleines",
+      "start": 45.68,
+      "end": 46.08
+    },
+    {
+      "text": " ",
+      "start": 46.08,
+      "end": 46.16
+    },
+    {
+      "text": "goldenes",
+      "start": 46.16,
+      "end": 46.64
+    },
+    {
+      "text": " ",
+      "start": 46.64,
+      "end": 46.74
     },
     {
       "text": "Zeichen,",
-      "start": 46.98,
-      "end": 47.5
+      "start": 46.74,
+      "end": 47.18
     },
     {
       "text": " ",
-      "start": 47.5,
-      "end": 47.84
+      "start": 47.18,
+      "end": 47.64
     },
     {
-      "text": "das",
-      "start": 47.84,
-      "end": 47.96
-    },
-    {
-      "text": " ",
-      "start": 47.96,
-      "end": 48
-    },
-    {
-      "text": "sie",
-      "start": 48,
-      "end": 48.08
+      "text": "eine",
+      "start": 47.64,
+      "end": 47.82
     },
     {
       "text": " ",
-      "start": 48.08,
-      "end": 48.14
+      "start": 47.82,
+      "end": 47.88
     },
     {
-      "text": "aus",
-      "start": 48.14,
-      "end": 48.3
-    },
-    {
-      "text": " ",
-      "start": 48.3,
-      "end": 48.38
-    },
-    {
-      "text": "Albins",
-      "start": 48.38,
-      "end": 48.78
+      "text": "Sanduhr.",
+      "start": 47.88,
+      "end": 48.4
     },
     {
       "text": " ",
-      "start": 48.78,
-      "end": 48.82
+      "start": 48.4,
+      "end": 49.08
     },
     {
-      "text": "Schrift",
-      "start": 48.82,
-      "end": 49.16
+      "text": "Nach",
+      "start": 49.08,
+      "end": 49.2
     },
     {
       "text": " ",
-      "start": 49.16,
-      "end": 49.22
+      "start": 49.2,
+      "end": 49.24
     },
     {
-      "text": "kannte.",
-      "start": 49.22,
-      "end": 49.74
+      "text": "der",
+      "start": 49.24,
+      "end": 49.36
     },
     {
-      "text": "\r",
-      "start": 49.74,
+      "text": " ",
+      "start": 49.36,
+      "end": 49.4
+    },
+    {
+      "text": "Mondsichel",
+      "start": 49.4,
       "end": 50.34
     },
     {
-      "text": "\n",
+      "text": " ",
       "start": 50.34,
-      "end": 50.341
+      "end": 50.42
     },
     {
-      "text": "\r",
-      "start": 50.341,
-      "end": 50.36
-    },
-    {
-      "text": "\n",
-      "start": 50.36,
-      "end": 50.4
-    },
-    {
-      "text": "Seite",
-      "start": 50.4,
-      "end": 50.68
+      "text": "und",
+      "start": 50.42,
+      "end": 50.5
     },
     {
       "text": " ",
-      "start": 50.68,
+      "start": 50.5,
+      "end": 50.54
+    },
+    {
+      "text": "der",
+      "start": 50.54,
+      "end": 50.66
+    },
+    {
+      "text": " ",
+      "start": 50.66,
       "end": 50.72
     },
     {
-      "text": "hundertzwanzig.",
+      "text": "Glocke",
       "start": 50.72,
-      "end": 51.74
+      "end": 51.04
     },
     {
       "text": " ",
-      "start": 51.74,
-      "end": 52.34
+      "start": 51.04,
+      "end": 51.2
     },
     {
-      "text": "Dieselbe",
-      "start": 52.34,
-      "end": 52.8
-    },
-    {
-      "text": " ",
-      "start": 52.8,
-      "end": 52.88
-    },
-    {
-      "text": "Zahl",
-      "start": 52.88,
-      "end": 53.12
+      "text": "das",
+      "start": 51.68,
+      "end": 51.86
     },
     {
       "text": " ",
-      "start": 53.12,
-      "end": 53.14
+      "start": 51.86,
+      "end": 51.92
     },
     {
-      "text": "wie",
-      "start": 53.14,
-      "end": 53.24
+      "text": "dritte.",
+      "start": 51.92,
+      "end": 52.38
     },
     {
-      "text": " ",
-      "start": 53.24,
+      "text": "\r",
+      "start": 52.38,
+      "end": 52.92
+    },
+    {
+      "text": "\n",
+      "start": 52.92,
+      "end": 52.921
+    },
+    {
+      "text": "\r",
+      "start": 52.921,
+      "end": 52.94
+    },
+    {
+      "text": "\n",
+      "start": 52.94,
+      "end": 52.98
+    },
+    {
+      "text": "Seite",
+      "start": 52.98,
       "end": 53.28
     },
     {
-      "text": "die",
+      "text": " ",
       "start": 53.28,
-      "end": 53.34
+      "end": 53.32
+    },
+    {
+      "text": "hundertzwanzig.",
+      "start": 53.32,
+      "end": 54.16
     },
     {
       "text": " ",
-      "start": 53.34,
-      "end": 53.38
+      "start": 54.16,
+      "end": 54.82
+    },
+    {
+      "text": "Dieselbe",
+      "start": 54.82,
+      "end": 55.24
+    },
+    {
+      "text": " ",
+      "start": 55.24,
+      "end": 55.32
+    },
+    {
+      "text": "Zahl",
+      "start": 55.32,
+      "end": 55.52
+    },
+    {
+      "text": " ",
+      "start": 55.52,
+      "end": 55.54
+    },
+    {
+      "text": "wie",
+      "start": 55.54,
+      "end": 55.62
+    },
+    {
+      "text": " ",
+      "start": 55.62,
+      "end": 55.64
+    },
+    {
+      "text": "die",
+      "start": 55.64,
+      "end": 55.72
+    },
+    {
+      "text": " ",
+      "start": 55.72,
+      "end": 55.76
     },
     {
       "text": "Bestellung.",
-      "start": 53.38,
-      "end": 54.08
-    },
-    {
-      "text": "\r",
-      "start": 54.08,
-      "end": 54.6
-    },
-    {
-      "text": "\n",
-      "start": 54.6,
-      "end": 54.601
-    },
-    {
-      "text": "\r",
-      "start": 54.601,
-      "end": 54.62
-    },
-    {
-      "text": "\n",
-      "start": 54.62,
-      "end": 54.64
-    },
-    {
-      "text": "Larissa",
-      "start": 54.66,
-      "end": 55.14
-    },
-    {
-      "text": " ",
-      "start": 55.14,
-      "end": 55.2
-    },
-    {
-      "text": "las",
-      "start": 55.2,
-      "end": 55.44
-    },
-    {
-      "text": " ",
-      "start": 55.44,
-      "end": 55.48
-    },
-    {
-      "text": "den",
-      "start": 55.48,
-      "end": 55.74
-    },
-    {
-      "text": " ",
-      "start": 55.74,
-      "end": 55.84
-    },
-    {
-      "text": "Absatz",
-      "start": 55.84,
+      "start": 55.76,
       "end": 56.32
     },
     {
-      "text": " ",
+      "text": "\r",
       "start": 56.32,
-      "end": 56.38
+      "end": 57.16
+    },
+    {
+      "text": "\n",
+      "start": 57.16,
+      "end": 57.160999999999994
+    },
+    {
+      "text": "\r",
+      "start": 57.16,
+      "end": 57.160999999999994
+    },
+    {
+      "text": "\n",
+      "start": 57.160999999999994,
+      "end": 57.2
+    },
+    {
+      "text": "Larissa",
+      "start": 57.2,
+      "end": 57.58
+    },
+    {
+      "text": " ",
+      "start": 57.58,
+      "end": 57.64
+    },
+    {
+      "text": "las",
+      "start": 57.64,
+      "end": 57.84
+    },
+    {
+      "text": " ",
+      "start": 57.84,
+      "end": 57.88
+    },
+    {
+      "text": "den",
+      "start": 57.88,
+      "end": 58.1
+    },
+    {
+      "text": " ",
+      "start": 58.1,
+      "end": 58.2
+    },
+    {
+      "text": "Absatz",
+      "start": 58.2,
+      "end": 58.76
+    },
+    {
+      "text": " ",
+      "start": 58.76,
+      "end": 58.82
     },
     {
       "text": "über",
-      "start": 56.38,
-      "end": 56.54
+      "start": 58.82,
+      "end": 58.96
     },
     {
       "text": " ",
-      "start": 56.54,
-      "end": 56.58
+      "start": 58.96,
+      "end": 59
     },
     {
       "text": "die",
-      "start": 56.58,
-      "end": 56.7
+      "start": 59,
+      "end": 59.14
     },
     {
       "text": " ",
-      "start": 56.7,
-      "end": 56.84
+      "start": 59.14,
+      "end": 59.3
     },
     {
       "text": "Zeitpost.",
-      "start": 56.84,
-      "end": 57.74
+      "start": 59.3,
+      "end": 60.16
     },
     {
       "text": " ",
-      "start": 57.74,
-      "end": 58.4
+      "start": 60.16,
+      "end": 60.76
     },
     {
       "text": "Ein",
-      "start": 58.4,
-      "end": 58.54
+      "start": 60.76,
+      "end": 60.88
     },
     {
       "text": " ",
-      "start": 58.54,
-      "end": 58.6
+      "start": 60.88,
+      "end": 60.92
     },
     {
       "text": "Archiv,",
-      "start": 58.6,
-      "end": 59.02
+      "start": 60.92,
+      "end": 61.34
     },
     {
       "text": " ",
-      "start": 59.02,
-      "end": 59.1
+      "start": 61.34,
+      "end": 61.42
     },
     {
       "text": "das",
-      "start": 59.1,
-      "end": 59.4
+      "start": 61.42,
+      "end": 61.56
     },
     {
       "text": " ",
-      "start": 59.4,
-      "end": 59.48
+      "start": 61.56,
+      "end": 61.6
     },
     {
       "text": "nur",
-      "start": 59.48,
-      "end": 59.66
+      "start": 61.6,
+      "end": 61.72
     },
     {
       "text": " ",
-      "start": 59.66,
-      "end": 59.7
+      "start": 61.72,
+      "end": 61.76
     },
     {
       "text": "der",
-      "start": 59.7,
-      "end": 59.88
+      "start": 61.76,
+      "end": 61.9
     },
     {
       "text": " ",
-      "start": 59.88,
-      "end": 59.98
+      "start": 61.9,
+      "end": 62
     },
     {
       "text": "Oberportier",
-      "start": 59.98,
-      "end": 60.66
+      "start": 62,
+      "end": 62.68
     },
     {
       "text": " ",
-      "start": 60.66,
-      "end": 60.72
-    },
-    {
-      "text": "kannte.",
-      "start": 60.72,
-      "end": 61.24
-    },
-    {
-      "text": " ",
-      "start": 61.24,
-      "end": 61.74
-    },
-    {
-      "text": "Ein",
-      "start": 61.74,
-      "end": 61.88
-    },
-    {
-      "text": " ",
-      "start": 61.88,
-      "end": 61.92
-    },
-    {
-      "text": "Schlüssel",
-      "start": 61.92,
-      "end": 62.64
-    },
-    {
-      "text": " ",
-      "start": 62.64,
+      "start": 62.68,
       "end": 62.74
     },
     {
-      "text": "im",
+      "text": "kannte.",
       "start": 62.74,
-      "end": 62.88
+      "end": 63.12
     },
     {
       "text": " ",
-      "start": 62.88,
-      "end": 62.96
+      "start": 63.12,
+      "end": 63.7
+    },
+    {
+      "text": "Ein",
+      "start": 63.7,
+      "end": 63.82
+    },
+    {
+      "text": " ",
+      "start": 63.82,
+      "end": 63.84
+    },
+    {
+      "text": "Schlüssel",
+      "start": 63.84,
+      "end": 64.519
+    },
+    {
+      "text": " ",
+      "start": 64.519,
+      "end": 64.599
+    },
+    {
+      "text": "im",
+      "start": 64.599,
+      "end": 64.72
+    },
+    {
+      "text": " ",
+      "start": 64.72,
+      "end": 64.76
     },
     {
       "text": "Sockel",
-      "start": 62.96,
-      "end": 63.26
+      "start": 64.76,
+      "end": 65.04
     },
     {
       "text": " ",
-      "start": 63.26,
-      "end": 63.32
+      "start": 65.04,
+      "end": 65.06
     },
     {
       "text": "der",
-      "start": 63.32,
-      "end": 63.48
+      "start": 65.06,
+      "end": 65.18
     },
     {
       "text": " ",
-      "start": 63.48,
-      "end": 63.56
+      "start": 65.18,
+      "end": 65.239
     },
     {
       "text": "Kugel.",
-      "start": 63.56,
-      "end": 64.099
+      "start": 65.239,
+      "end": 65.62
     },
     {
       "text": " ",
-      "start": 64.099,
-      "end": 64.10000000000001
+      "start": 65.62,
+      "end": 66.34
     },
     {
       "text": "Das",
-      "start": 64.739,
-      "end": 65.019
+      "start": 66.34,
+      "end": 66.6
     },
     {
       "text": " ",
-      "start": 65.019,
-      "end": 65.08
+      "start": 66.6,
+      "end": 66.66
     },
     {
       "text": "passte",
-      "start": 65.08,
-      "end": 65.42
-    },
-    {
-      "text": " ",
-      "start": 65.42,
-      "end": 65.5
-    },
-    {
-      "text": "zu",
-      "start": 65.5,
-      "end": 65.68
-    },
-    {
-      "text": " ",
-      "start": 65.68,
-      "end": 65.78
-    },
-    {
-      "text": "allem,",
-      "start": 65.78,
-      "end": 66
-    },
-    {
-      "text": " ",
-      "start": 66,
-      "end": 66.06
-    },
-    {
-      "text": "was",
-      "start": 66.06,
-      "end": 66.22
-    },
-    {
-      "text": " ",
-      "start": 66.22,
-      "end": 66.26
-    },
-    {
-      "text": "sie",
-      "start": 66.26,
-      "end": 66.38
-    },
-    {
-      "text": " ",
-      "start": 66.38,
-      "end": 66.44
-    },
-    {
-      "text": "wusste.",
-      "start": 66.44,
-      "end": 66.9
-    },
-    {
-      "text": " ",
-      "start": 66.9,
+      "start": 66.66,
       "end": 67
     },
     {
-      "text": "Aber",
-      "start": 67.72,
-      "end": 67.88
+      "text": " ",
+      "start": 67,
+      "end": 67.08
+    },
+    {
+      "text": "zu",
+      "start": 67.08,
+      "end": 67.26
     },
     {
       "text": " ",
-      "start": 67.88,
+      "start": 67.26,
+      "end": 67.36
+    },
+    {
+      "text": "allem,",
+      "start": 67.36,
+      "end": 67.58
+    },
+    {
+      "text": " ",
+      "start": 67.58,
+      "end": 67.66
+    },
+    {
+      "text": "was",
+      "start": 67.66,
+      "end": 67.8
+    },
+    {
+      "text": " ",
+      "start": 67.8,
+      "end": 67.82
+    },
+    {
+      "text": "sie",
+      "start": 67.82,
       "end": 67.94
     },
     {
-      "text": "es",
+      "text": " ",
       "start": 67.94,
-      "end": 68.06
+      "end": 67.98
+    },
+    {
+      "text": "wusste.",
+      "start": 68,
+      "end": 68.44
     },
     {
       "text": " ",
-      "start": 68.06,
-      "end": 68.12
+      "start": 68.44,
+      "end": 68.46
+    },
+    {
+      "text": "Aber",
+      "start": 69.22,
+      "end": 69.4
+    },
+    {
+      "text": " ",
+      "start": 69.4,
+      "end": 69.44
+    },
+    {
+      "text": "es",
+      "start": 69.44,
+      "end": 69.54
+    },
+    {
+      "text": " ",
+      "start": 69.54,
+      "end": 69.6
     },
     {
       "text": "verriet",
-      "start": 68.12,
-      "end": 68.56
+      "start": 69.6,
+      "end": 70
     },
     {
       "text": " ",
-      "start": 68.56,
-      "end": 68.62
+      "start": 70,
+      "end": 70.06
     },
     {
       "text": "nicht,",
-      "start": 68.62,
-      "end": 68.96
+      "start": 70.06,
+      "end": 70.32
     },
     {
       "text": " ",
-      "start": 68.96,
-      "end": 69.52
+      "start": 70.32,
+      "end": 70.38
     },
     {
       "text": "wo",
-      "start": 69.52,
-      "end": 69.62
+      "start": 70.38,
+      "end": 70.48
     },
     {
       "text": " ",
-      "start": 69.62,
-      "end": 69.64
+      "start": 70.48,
+      "end": 70.5
     },
     {
       "text": "der",
-      "start": 69.64,
-      "end": 69.76
+      "start": 70.5,
+      "end": 70.64
     },
     {
       "text": " ",
-      "start": 69.76,
-      "end": 69.82
+      "start": 70.64,
+      "end": 70.7
     },
     {
       "text": "Weg",
-      "start": 69.82,
-      "end": 70.04
+      "start": 70.7,
+      "end": 70.9
     },
     {
       "text": " ",
-      "start": 70.04,
-      "end": 70.1
+      "start": 70.9,
+      "end": 70.96
     },
     {
       "text": "begann.",
-      "start": 70.1,
-      "end": 70.6
+      "start": 70.96,
+      "end": 71.42
     },
     {
       "text": "\r",
-      "start": 70.6,
-      "end": 71.2
+      "start": 71.42,
+      "end": 71.44
     },
     {
       "text": "\n",
-      "start": 71.2,
-      "end": 71.22
+      "start": 71.44,
+      "end": 71.441
     },
     {
       "text": "\r",
-      "start": 71.22,
-      "end": 71.221
+      "start": 71.441,
+      "end": 72
     },
     {
       "text": "\n",
-      "start": 71.221,
-      "end": 71.26
+      "start": 72,
+      "end": 72.04
     },
     {
       "text": "Vielleicht",
-      "start": 71.26,
-      "end": 71.68
+      "start": 72.04,
+      "end": 72.44
     },
     {
       "text": " ",
-      "start": 71.68,
-      "end": 71.72
+      "start": 72.44,
+      "end": 72.5
     },
     {
       "text": "musste",
-      "start": 71.72,
-      "end": 72.02
+      "start": 72.5,
+      "end": 72.76
     },
     {
       "text": " ",
-      "start": 72.02,
-      "end": 72.08
+      "start": 72.76,
+      "end": 72.8
     },
     {
       "text": "man",
-      "start": 72.08,
-      "end": 72.22
+      "start": 72.8,
+      "end": 72.94
     },
     {
       "text": " ",
-      "start": 72.22,
-      "end": 72.26
-    },
-    {
-      "text": "nicht",
-      "start": 72.26,
-      "end": 72.46
-    },
-    {
-      "text": " ",
-      "start": 72.46,
-      "end": 72.56
-    },
-    {
-      "text": "alles",
-      "start": 72.56,
-      "end": 72.88
-    },
-    {
-      "text": " ",
-      "start": 72.88,
+      "start": 72.94,
       "end": 72.96
     },
     {
-      "text": "lesen.",
+      "text": "nicht",
       "start": 72.96,
-      "end": 73.5
+      "end": 73.16
     },
     {
       "text": " ",
-      "start": 73.5,
-      "end": 73.501
+      "start": 73.16,
+      "end": 73.26
+    },
+    {
+      "text": "alles",
+      "start": 73.26,
+      "end": 73.56
+    },
+    {
+      "text": " ",
+      "start": 73.56,
+      "end": 73.66
+    },
+    {
+      "text": "lesen.",
+      "start": 73.66,
+      "end": 74.16
+    },
+    {
+      "text": " ",
+      "start": 74.16,
+      "end": 74.161
     },
     {
       "text": "Nur",
-      "start": 74.16,
-      "end": 74.36
+      "start": 74.84,
+      "end": 75.02
     },
     {
       "text": " ",
-      "start": 74.36,
-      "end": 74.42
+      "start": 75.02,
+      "end": 75.08
     },
     {
       "text": "das",
-      "start": 74.42,
-      "end": 74.64
+      "start": 75.08,
+      "end": 75.28
     },
     {
       "text": " ",
-      "start": 74.64,
-      "end": 74.7
+      "start": 75.28,
+      "end": 75.34
     },
     {
       "text": "Richtige.",
-      "start": 74.7,
-      "end": 75.28
+      "start": 75.34,
+      "end": 75.94
     }
   ]
 }

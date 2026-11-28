@@ -1,770 +1,735 @@
 {
-  "hash": "74598d8136215564",
-  "loss": 0.5742247737183863,
+  "hash": "d2f6d064ed243c96",
+  "loss": 0.49757250263902725,
   "words": [
     {
-      "text": "Jonas",
+      "text": "Mira",
       "start": 0.1,
+      "end": 0.38
+    },
+    {
+      "text": " ",
+      "start": 0.38,
       "end": 0.42
     },
     {
-      "text": " ",
+      "text": "war",
       "start": 0.42,
-      "end": 0.46
-    },
-    {
-      "text": "trat",
-      "start": 0.46,
-      "end": 0.74
+      "end": 0.54
     },
     {
       "text": " ",
-      "start": 0.74,
-      "end": 0.8
+      "start": 0.54,
+      "end": 0.6
     },
     {
-      "text": "aus",
-      "start": 0.8,
-      "end": 0.9
-    },
-    {
-      "text": " ",
-      "start": 0.9,
-      "end": 0.94
-    },
-    {
-      "text": "dem",
-      "start": 0.94,
-      "end": 1.08
+      "text": "mitgekommen,",
+      "start": 0.6,
+      "end": 1.24
     },
     {
       "text": " ",
-      "start": 1.08,
-      "end": 1.12
+      "start": 1.24,
+      "end": 1.32
     },
     {
-      "text": "Schatten",
-      "start": 1.12,
-      "end": 1.5
-    },
-    {
-      "text": " ",
-      "start": 1.5,
-      "end": 1.62
-    },
-    {
-      "text": "zwischen",
-      "start": 1.62,
-      "end": 1.88
+      "text": "sie",
+      "start": 1.32,
+      "end": 1.42
     },
     {
       "text": " ",
-      "start": 1.88,
-      "end": 1.92
+      "start": 1.42,
+      "end": 1.44
     },
     {
-      "text": "den",
-      "start": 1.92,
+      "text": "hatte",
+      "start": 1.44,
+      "end": 1.64
+    },
+    {
+      "text": " ",
+      "start": 1.64,
+      "end": 1.68
+    },
+    {
+      "text": "darauf",
+      "start": 1.68,
+      "end": 2
+    },
+    {
+      "text": " ",
+      "start": 2,
       "end": 2.04
     },
     {
-      "text": " ",
+      "text": "bestanden.",
       "start": 2.04,
-      "end": 2.1
-    },
-    {
-      "text": "Regalen.",
-      "start": 2.1,
-      "end": 2.68
+      "end": 2.8
     },
     {
       "text": " ",
-      "start": 2.68,
-      "end": 2.7
+      "start": 2.8,
+      "end": 3.38
     },
     {
-      "text": "Keine",
-      "start": 3.32,
-      "end": 3.56
-    },
-    {
-      "text": " ",
-      "start": 3.56,
-      "end": 3.66
-    },
-    {
-      "text": "Eile,",
-      "start": 3.66,
-      "end": 3.98
+      "text": "Doch",
+      "start": 3.38,
+      "end": 3.58
     },
     {
       "text": " ",
-      "start": 3.98,
-      "end": 4.34
+      "start": 3.58,
+      "end": 3.62
     },
     {
-      "text": "kein",
-      "start": 4.34,
-      "end": 4.48
+      "text": "es",
+      "start": 3.62,
+      "end": 3.78
     },
     {
       "text": " ",
-      "start": 4.48,
-      "end": 4.54
+      "start": 3.78,
+      "end": 3.84
     },
     {
-      "text": "Lächeln",
-      "start": 4.54,
+      "text": "war",
+      "start": 3.84,
+      "end": 4.019
+    },
+    {
+      "text": " ",
+      "start": 4.019,
+      "end": 4.08
+    },
+    {
+      "text": "nicht",
+      "start": 4.08,
+      "end": 4.3
+    },
+    {
+      "text": " ",
+      "start": 4.3,
+      "end": 4.38
+    },
+    {
+      "text": "Mira,",
+      "start": 4.38,
+      "end": 4.76
+    },
+    {
+      "text": " ",
+      "start": 4.76,
       "end": 4.84
     },
     {
-      "text": " ",
+      "text": "die",
       "start": 4.84,
-      "end": 4.9
-    },
-    {
-      "text": "mehr.",
-      "start": 4.9,
-      "end": 5.12
-    },
-    {
-      "text": "\r",
-      "start": 5.12,
-      "end": 5.84
-    },
-    {
-      "text": "\n",
-      "start": 5.84,
-      "end": 5.841
-    },
-    {
-      "text": "\r",
-      "start": 5.841,
-      "end": 5.9
-    },
-    {
-      "text": "\n",
-      "start": 5.9,
-      "end": 5.92
-    },
-    {
-      "text": "Er",
-      "start": 5.92,
-      "end": 6.02
+      "end": 4.94
     },
     {
       "text": " ",
-      "start": 6.02,
-      "end": 6.06
+      "start": 4.94,
+      "end": 5
     },
     {
-      "text": "habe",
-      "start": 6.06,
+      "text": "Larissa",
+      "start": 5,
+      "end": 5.54
+    },
+    {
+      "text": " ",
+      "start": 5.54,
+      "end": 5.6
+    },
+    {
+      "text": "im",
+      "start": 5.6,
+      "end": 5.72
+    },
+    {
+      "text": " ",
+      "start": 5.72,
+      "end": 5.8
+    },
+    {
+      "text": "Dunkeln",
+      "start": 5.8,
       "end": 6.32
     },
     {
       "text": " ",
       "start": 6.32,
-      "end": 6.38
+      "end": 6.46
     },
     {
-      "text": "lange",
-      "start": 6.38,
-      "end": 6.62
-    },
-    {
-      "text": " ",
-      "start": 6.62,
-      "end": 6.66
-    },
-    {
-      "text": "gewartet,",
-      "start": 6.66,
-      "end": 7.32
+      "text": "atmen",
+      "start": 6.46,
+      "end": 6.78
     },
     {
       "text": " ",
-      "start": 7.32,
-      "end": 7.321000000000001
+      "start": 6.78,
+      "end": 6.84
     },
     {
-      "text": "sagte",
-      "start": 7.9,
-      "end": 8.26
-    },
-    {
-      "text": " ",
-      "start": 8.26,
-      "end": 8.36
-    },
-    {
-      "text": "er.",
-      "start": 8.36,
-      "end": 8.56
+      "text": "hörte.",
+      "start": 6.84,
+      "end": 7.24
     },
     {
       "text": " ",
-      "start": 8.56,
-      "end": 9.3
+      "start": 7.24,
+      "end": 7.2410000000000005
     },
     {
-      "text": "Länger",
-      "start": 9.3,
-      "end": 9.6
+      "text": "Jonas",
+      "start": 8.039,
+      "end": 8.42
     },
     {
       "text": " ",
-      "start": 9.6,
-      "end": 9.68
+      "start": 8.42,
+      "end": 8.46
     },
     {
-      "text": "als",
-      "start": 9.68,
+      "text": "trat",
+      "start": 8.46,
+      "end": 8.7
+    },
+    {
+      "text": " ",
+      "start": 8.7,
+      "end": 8.74
+    },
+    {
+      "text": "aus",
+      "start": 8.74,
+      "end": 8.84
+    },
+    {
+      "text": " ",
+      "start": 8.84,
+      "end": 8.88
+    },
+    {
+      "text": "dem",
+      "start": 8.88,
+      "end": 9
+    },
+    {
+      "text": " ",
+      "start": 9,
+      "end": 9.06
+    },
+    {
+      "text": "Schatten",
+      "start": 9.06,
+      "end": 9.72
+    },
+    {
+      "text": " ",
+      "start": 9.72,
       "end": 9.84
     },
     {
-      "text": " ",
+      "text": "zwischen",
       "start": 9.84,
-      "end": 9.88
-    },
-    {
-      "text": "sie",
-      "start": 9.88,
-      "end": 10
+      "end": 10.14
     },
     {
       "text": " ",
-      "start": 10,
-      "end": 10.06
+      "start": 10.14,
+      "end": 10.16
     },
     {
-      "text": "denke.",
-      "start": 10.06,
-      "end": 10.48
-    },
-    {
-      "text": " ",
-      "start": 10.48,
-      "end": 10.481
-    },
-    {
-      "text": "Sein",
-      "start": 11.26,
-      "end": 11.4
+      "text": "den",
+      "start": 10.16,
+      "end": 10.3
     },
     {
       "text": " ",
-      "start": 11.4,
-      "end": 11.48
+      "start": 10.3,
+      "end": 10.36
     },
     {
-      "text": "Urgroßvater",
-      "start": 11.48,
-      "end": 12.38
+      "text": "Regalen.",
+      "start": 10.36,
+      "end": 10.96
     },
     {
       "text": " ",
-      "start": 12.38,
-      "end": 12.78
+      "start": 10.96,
+      "end": 10.961
+    },
+    {
+      "text": "Keine",
+      "start": 11.56,
+      "end": 11.84
+    },
+    {
+      "text": " ",
+      "start": 11.84,
+      "end": 11.92
+    },
+    {
+      "text": "Eile,",
+      "start": 11.92,
+      "end": 12.2
+    },
+    {
+      "text": " ",
+      "start": 12.2,
+      "end": 12.72
+    },
+    {
+      "text": "kein",
+      "start": 12.72,
+      "end": 12.88
+    },
+    {
+      "text": " ",
+      "start": 12.88,
+      "end": 12.92
+    },
+    {
+      "text": "Lächeln",
+      "start": 12.92,
+      "end": 13.28
+    },
+    {
+      "text": " ",
+      "start": 13.28,
+      "end": 13.34
+    },
+    {
+      "text": "mehr.",
+      "start": 13.34,
+      "end": 13.54
+    },
+    {
+      "text": "\r",
+      "start": 13.54,
+      "end": 14.46
+    },
+    {
+      "text": "\n",
+      "start": 14.46,
+      "end": 14.461
+    },
+    {
+      "text": "\r",
+      "start": 14.46,
+      "end": 14.461
+    },
+    {
+      "text": "\n",
+      "start": 14.46,
+      "end": 14.461
+    },
+    {
+      "text": "Er",
+      "start": 14.52,
+      "end": 14.62
+    },
+    {
+      "text": " ",
+      "start": 14.62,
+      "end": 14.68
     },
     {
       "text": "habe",
-      "start": 12.78,
-      "end": 12.98
+      "start": 14.68,
+      "end": 14.9
     },
     {
       "text": " ",
-      "start": 12.98,
-      "end": 13.1
+      "start": 14.9,
+      "end": 14.96
     },
     {
-      "text": "neunzehnhundertsechsundzwanzig",
-      "start": 13.1,
-      "end": 14.86
-    },
-    {
-      "text": " ",
-      "start": 14.86,
-      "end": 15.3
-    },
-    {
-      "text": "die",
-      "start": 15.3,
-      "end": 15.46
+      "text": "lange",
+      "start": 14.96,
+      "end": 15.18
     },
     {
       "text": " ",
-      "start": 15.46,
-      "end": 15.56
+      "start": 15.18,
+      "end": 15.22
     },
     {
-      "text": "Akte",
-      "start": 15.56,
+      "text": "gewartet,",
+      "start": 15.22,
       "end": 15.84
     },
     {
       "text": " ",
       "start": 15.84,
-      "end": 15.88
+      "end": 16.379
     },
     {
-      "text": "geführt.",
-      "start": 15.88,
-      "end": 16.4
-    },
-    {
-      "text": " ",
-      "start": 16.4,
-      "end": 17.16
-    },
-    {
-      "text": "Inspektor",
-      "start": 17.16,
-      "end": 17.68
+      "text": "sagte",
+      "start": 16.379,
+      "end": 16.74
     },
     {
       "text": " ",
-      "start": 17.68,
-      "end": 17.74
+      "start": 16.74,
+      "end": 16.82
     },
     {
-      "text": "Anton",
-      "start": 17.74,
-      "end": 18.02
-    },
-    {
-      "text": " ",
-      "start": 18.02,
-      "end": 18.1
-    },
-    {
-      "text": "Reiter.",
-      "start": 18.1,
-      "end": 18.54
+      "text": "er.",
+      "start": 16.82,
+      "end": 17.02
     },
     {
       "text": " ",
-      "start": 18.54,
-      "end": 18.541
+      "start": 17.02,
+      "end": 17.84
     },
     {
-      "text": "Er",
-      "start": 19.34,
-      "end": 19.4
+      "text": "Länger",
+      "start": 17.84,
+      "end": 18.2
     },
     {
       "text": " ",
-      "start": 19.4,
-      "end": 19.44
+      "start": 18.2,
+      "end": 18.26
+    },
+    {
+      "text": "als",
+      "start": 18.28,
+      "end": 18.42
+    },
+    {
+      "text": " ",
+      "start": 18.42,
+      "end": 18.46
+    },
+    {
+      "text": "sie",
+      "start": 18.46,
+      "end": 18.58
+    },
+    {
+      "text": " ",
+      "start": 18.58,
+      "end": 18.64
+    },
+    {
+      "text": "denke.",
+      "start": 18.64,
+      "end": 19.1
+    },
+    {
+      "text": " ",
+      "start": 19.1,
+      "end": 19.7
+    },
+    {
+      "text": "Sein",
+      "start": 19.7,
+      "end": 19.84
+    },
+    {
+      "text": " ",
+      "start": 19.84,
+      "end": 19.9
+    },
+    {
+      "text": "Urgroßvater",
+      "start": 19.9,
+      "end": 20.6
+    },
+    {
+      "text": " ",
+      "start": 20.6,
+      "end": 20.66
     },
     {
       "text": "habe",
-      "start": 19.44,
-      "end": 19.62
+      "start": 20.66,
+      "end": 20.86
     },
     {
       "text": " ",
-      "start": 19.62,
-      "end": 19.68
-    },
-    {
-      "text": "die",
-      "start": 19.68,
-      "end": 19.82
-    },
-    {
-      "text": " ",
-      "start": 19.82,
-      "end": 19.88
-    },
-    {
-      "text": "Dame",
-      "start": 19.88,
-      "end": 20.22
-    },
-    {
-      "text": " ",
-      "start": 20.22,
-      "end": 20.32
-    },
-    {
-      "text": "aus",
-      "start": 20.32,
-      "end": 20.5
-    },
-    {
-      "text": " ",
-      "start": 20.5,
-      "end": 20.64
-    },
-    {
-      "text": "Zimmer",
-      "start": 20.64,
+      "start": 20.86,
       "end": 20.96
     },
     {
-      "text": " ",
+      "text": "neunzehnhundertsechsundzwanzig",
       "start": 20.96,
-      "end": 21.04
-    },
-    {
-      "text": "vierundzwanzig",
-      "start": 21.04,
-      "end": 21.92
+      "end": 23.06
     },
     {
       "text": " ",
-      "start": 21.92,
-      "end": 22
+      "start": 23.06,
+      "end": 23.1
     },
     {
-      "text": "nie",
-      "start": 22,
-      "end": 22.12
-    },
-    {
-      "text": " ",
-      "start": 22.12,
-      "end": 22.18
-    },
-    {
-      "text": "gefunden,",
-      "start": 22.18,
-      "end": 22.76
+      "text": "die",
+      "start": 23.1,
+      "end": 23.24
     },
     {
       "text": " ",
-      "start": 22.76,
-      "end": 22.761000000000003
+      "start": 23.24,
+      "end": 23.36
     },
     {
-      "text": "und",
-      "start": 23.4,
-      "end": 23.48
-    },
-    {
-      "text": " ",
-      "start": 23.48,
-      "end": 23.52
-    },
-    {
-      "text": "er",
-      "start": 23.54,
-      "end": 23.6
+      "text": "Akte",
+      "start": 23.36,
+      "end": 23.62
     },
     {
       "text": " ",
-      "start": 23.6,
-      "end": 23.64
+      "start": 23.62,
+      "end": 23.66
+    },
+    {
+      "text": "geführt.",
+      "start": 23.66,
+      "end": 24.26
+    },
+    {
+      "text": " ",
+      "start": 24.26,
+      "end": 25
+    },
+    {
+      "text": "Inspektor",
+      "start": 25,
+      "end": 25.6
+    },
+    {
+      "text": " ",
+      "start": 25.6,
+      "end": 25.7
+    },
+    {
+      "text": "Anton",
+      "start": 25.7,
+      "end": 26.06
+    },
+    {
+      "text": " ",
+      "start": 26.06,
+      "end": 26.2
+    },
+    {
+      "text": "Reiter.",
+      "start": 26.2,
+      "end": 26.7
+    },
+    {
+      "text": " ",
+      "start": 26.7,
+      "end": 27.54
+    },
+    {
+      "text": "Er",
+      "start": 27.54,
+      "end": 27.64
+    },
+    {
+      "text": " ",
+      "start": 27.64,
+      "end": 27.68
     },
     {
       "text": "habe",
-      "start": 23.64,
-      "end": 23.86
+      "start": 27.68,
+      "end": 27.86
     },
     {
       "text": " ",
-      "start": 23.86,
-      "end": 23.92
+      "start": 27.86,
+      "end": 27.9
+    },
+    {
+      "text": "die",
+      "start": 27.9,
+      "end": 28.02
+    },
+    {
+      "text": " ",
+      "start": 28.02,
+      "end": 28.1
+    },
+    {
+      "text": "Dame",
+      "start": 28.1,
+      "end": 28.46
+    },
+    {
+      "text": " ",
+      "start": 28.46,
+      "end": 28.52
+    },
+    {
+      "text": "aus",
+      "start": 28.52,
+      "end": 28.72
+    },
+    {
+      "text": " ",
+      "start": 28.72,
+      "end": 28.84
+    },
+    {
+      "text": "Zimmer",
+      "start": 28.84,
+      "end": 29.18
+    },
+    {
+      "text": " ",
+      "start": 29.18,
+      "end": 29.28
+    },
+    {
+      "text": "vierundzwanzig",
+      "start": 29.28,
+      "end": 30.26
+    },
+    {
+      "text": " ",
+      "start": 30.26,
+      "end": 30.38
     },
     {
       "text": "nie",
-      "start": 23.92,
-      "end": 24.08
+      "start": 30.38,
+      "end": 30.54
     },
     {
       "text": " ",
-      "start": 24.08,
-      "end": 24.18
+      "start": 30.54,
+      "end": 30.6
     },
     {
-      "text": "aufgehört,",
-      "start": 24.18,
-      "end": 24.62
-    },
-    {
-      "text": " ",
-      "start": 24.62,
-      "end": 24.66
-    },
-    {
-      "text": "nach",
-      "start": 24.66,
-      "end": 24.8
+      "text": "gefunden,",
+      "start": 30.6,
+      "end": 31.26
     },
     {
       "text": " ",
-      "start": 24.8,
-      "end": 24.84
+      "start": 31.26,
+      "end": 31.64
     },
     {
-      "text": "ihr",
-      "start": 24.84,
-      "end": 24.94
-    },
-    {
-      "text": " ",
-      "start": 24.94,
-      "end": 25.02
-    },
-    {
-      "text": "zu",
-      "start": 25.02,
-      "end": 25.16
+      "text": "und",
+      "start": 31.64,
+      "end": 31.72
     },
     {
       "text": " ",
-      "start": 25.16,
-      "end": 25.22
-    },
-    {
-      "text": "suchen.",
-      "start": 25.22,
-      "end": 25.66
-    },
-    {
-      "text": " ",
-      "start": 25.66,
-      "end": 25.661
-    },
-    {
-      "text": "Das",
-      "start": 26.16,
-      "end": 26.38
-    },
-    {
-      "text": " ",
-      "start": 26.38,
-      "end": 26.44
-    },
-    {
-      "text": "Archiv",
-      "start": 26.44,
-      "end": 26.88
-    },
-    {
-      "text": " ",
-      "start": 26.88,
-      "end": 26.94
-    },
-    {
-      "text": "sei",
-      "start": 26.94,
-      "end": 27.06
-    },
-    {
-      "text": " ",
-      "start": 27.06,
-      "end": 27.08
-    },
-    {
-      "text": "die",
-      "start": 27.08,
-      "end": 27.2
-    },
-    {
-      "text": " ",
-      "start": 27.2,
-      "end": 27.28
-    },
-    {
-      "text": "einzige",
-      "start": 27.28,
-      "end": 27.66
-    },
-    {
-      "text": " ",
-      "start": 27.66,
-      "end": 27.74
-    },
-    {
-      "text": "Antwort,",
-      "start": 27.74,
-      "end": 28.24
-    },
-    {
-      "text": " ",
-      "start": 28.24,
-      "end": 28.58
-    },
-    {
-      "text": "die",
-      "start": 28.58,
-      "end": 28.66
-    },
-    {
-      "text": " ",
-      "start": 28.66,
-      "end": 28.7
-    },
-    {
-      "text": "die",
-      "start": 28.7,
-      "end": 28.8
-    },
-    {
-      "text": " ",
-      "start": 28.8,
-      "end": 28.86
-    },
-    {
-      "text": "Familie",
-      "start": 28.86,
-      "end": 29.32
-    },
-    {
-      "text": " ",
-      "start": 29.32,
-      "end": 29.38
-    },
-    {
-      "text": "Reiter",
-      "start": 29.38,
-      "end": 29.76
-    },
-    {
-      "text": " ",
-      "start": 29.76,
-      "end": 29.82
-    },
-    {
-      "text": "nie",
-      "start": 29.82,
-      "end": 29.96
-    },
-    {
-      "text": " ",
-      "start": 29.96,
-      "end": 30
-    },
-    {
-      "text": "bekommen",
-      "start": 30,
-      "end": 30.46
-    },
-    {
-      "text": " ",
-      "start": 30.46,
-      "end": 30.5
-    },
-    {
-      "text": "habe.",
-      "start": 30.5,
-      "end": 30.92
-    },
-    {
-      "text": " ",
-      "start": 30.92,
-      "end": 30.921000000000003
-    },
-    {
-      "text": "Und",
-      "start": 31.52,
+      "start": 31.72,
       "end": 31.74
     },
     {
-      "text": " ",
+      "text": "er",
       "start": 31.74,
-      "end": 32.32
-    },
-    {
-      "text": "die",
-      "start": 32.32,
-      "end": 32.42
+      "end": 31.84
     },
     {
       "text": " ",
-      "start": 32.42,
+      "start": 31.84,
+      "end": 31.88
+    },
+    {
+      "text": "habe",
+      "start": 31.9,
+      "end": 32.1
+    },
+    {
+      "text": " ",
+      "start": 32.1,
+      "end": 32.22
+    },
+    {
+      "text": "nie",
+      "start": 32.22,
+      "end": 32.4
+    },
+    {
+      "text": " ",
+      "start": 32.4,
       "end": 32.52
     },
     {
-      "text": "einzige,",
+      "text": "aufgehört,",
       "start": 32.52,
-      "end": 32.98
+      "end": 33.02
     },
     {
       "text": " ",
-      "start": 32.98,
-      "end": 33.64
+      "start": 33.02,
+      "end": 33.08
     },
     {
-      "text": "die",
-      "start": 33.64,
-      "end": 33.74
-    },
-    {
-      "text": " ",
-      "start": 33.74,
-      "end": 33.78
-    },
-    {
-      "text": "sich",
-      "start": 33.78,
-      "end": 33.94
+      "text": "nach",
+      "start": 33.08,
+      "end": 33.22
     },
     {
       "text": " ",
-      "start": 33.94,
-      "end": 33.98
+      "start": 33.22,
+      "end": 33.26
     },
     {
-      "text": "bezahlt",
-      "start": 33.98,
-      "end": 34.54
-    },
-    {
-      "text": " ",
-      "start": 34.54,
-      "end": 34.6
-    },
-    {
-      "text": "mache.",
-      "start": 34.6,
-      "end": 34.88
-    },
-    {
-      "text": "\r",
-      "start": 34.88,
-      "end": 35.6
-    },
-    {
-      "text": "\n",
-      "start": 35.6,
-      "end": 35.601
-    },
-    {
-      "text": "\r",
-      "start": 35.6,
-      "end": 35.601
-    },
-    {
-      "text": "\n",
-      "start": 35.601,
-      "end": 35.66
-    },
-    {
-      "text": "Oben",
-      "start": 35.66,
-      "end": 35.84
+      "text": "ihr",
+      "start": 33.26,
+      "end": 33.38
     },
     {
       "text": " ",
-      "start": 35.84,
-      "end": 35.9
+      "start": 33.38,
+      "end": 33.46
     },
     {
-      "text": "im",
-      "start": 35.9,
-      "end": 35.96
+      "text": "zu",
+      "start": 33.46,
+      "end": 33.6
     },
     {
       "text": " ",
-      "start": 35.96,
-      "end": 36.02
+      "start": 33.6,
+      "end": 33.68
     },
     {
-      "text": "Turm",
-      "start": 36.02,
+      "text": "suchen.",
+      "start": 33.68,
+      "end": 34.18
+    },
+    {
+      "text": " ",
+      "start": 34.18,
+      "end": 34.181
+    },
+    {
+      "text": "Das",
+      "start": 34.92,
+      "end": 35.12
+    },
+    {
+      "text": " ",
+      "start": 35.12,
+      "end": 35.18
+    },
+    {
+      "text": "Archiv",
+      "start": 35.18,
+      "end": 35.68
+    },
+    {
+      "text": " ",
+      "start": 35.68,
+      "end": 35.82
+    },
+    {
+      "text": "sei",
+      "start": 36.18,
       "end": 36.32
     },
     {
@@ -773,219 +738,434 @@
       "end": 36.36
     },
     {
-      "text": "schlug",
+      "text": "die",
       "start": 36.36,
-      "end": 36.6
+      "end": 36.46
     },
     {
       "text": " ",
-      "start": 36.6,
-      "end": 36.64
+      "start": 36.46,
+      "end": 36.56
+    },
+    {
+      "text": "einzige",
+      "start": 36.56,
+      "end": 37.02
+    },
+    {
+      "text": " ",
+      "start": 37.02,
+      "end": 37.14
+    },
+    {
+      "text": "Antwort,",
+      "start": 37.14,
+      "end": 37.68
+    },
+    {
+      "text": " ",
+      "start": 37.68,
+      "end": 38.02
     },
     {
       "text": "die",
-      "start": 36.64,
-      "end": 36.74
+      "start": 38.02,
+      "end": 38.12
     },
     {
       "text": " ",
-      "start": 36.74,
-      "end": 36.82
+      "start": 38.12,
+      "end": 38.16
     },
     {
-      "text": "Uhr.",
-      "start": 36.82,
-      "end": 37.06
-    },
-    {
-      "text": " ",
-      "start": 37.06,
-      "end": 37.2
-    },
-    {
-      "text": "Eins.",
-      "start": 37.82,
-      "end": 38.2
+      "text": "die",
+      "start": 38.16,
+      "end": 38.28
     },
     {
       "text": " ",
-      "start": 38.2,
-      "end": 38.201
+      "start": 38.28,
+      "end": 38.34
     },
     {
-      "text": "Zwei.",
-      "start": 38.92,
-      "end": 39.36
-    },
-    {
-      "text": " ",
-      "start": 39.36,
-      "end": 39.361
-    },
-    {
-      "text": "Bei",
-      "start": 39.98,
-      "end": 40.14
+      "text": "Familie",
+      "start": 38.34,
+      "end": 38.88
     },
     {
       "text": " ",
-      "start": 40.14,
-      "end": 40.22
+      "start": 38.88,
+      "end": 38.94
     },
     {
-      "text": "zwölf",
-      "start": 40.22,
-      "end": 40.6
-    },
-    {
-      "text": " ",
-      "start": 40.6,
-      "end": 40.64
-    },
-    {
-      "text": "ging",
-      "start": 40.64,
-      "end": 40.76
+      "text": "Reiter",
+      "start": 38.94,
+      "end": 39.44
     },
     {
       "text": " ",
-      "start": 40.76,
-      "end": 40.8
+      "start": 39.44,
+      "end": 39.92
     },
     {
-      "text": "ein",
-      "start": 40.8,
-      "end": 40.94
-    },
-    {
-      "text": " ",
-      "start": 40.94,
-      "end": 41
-    },
-    {
-      "text": "Ruck",
-      "start": 41,
-      "end": 41.2
+      "text": "nie",
+      "start": 39.92,
+      "end": 40.12
     },
     {
       "text": " ",
-      "start": 41.2,
-      "end": 41.24
+      "start": 40.12,
+      "end": 40.18
     },
     {
-      "text": "durch",
-      "start": 41.24,
-      "end": 41.42
-    },
-    {
-      "text": " ",
-      "start": 41.42,
-      "end": 41.46
-    },
-    {
-      "text": "das",
-      "start": 41.46,
-      "end": 41.62
+      "text": "bekommen",
+      "start": 40.18,
+      "end": 40.7
     },
     {
       "text": " ",
-      "start": 41.62,
-      "end": 41.66
+      "start": 40.7,
+      "end": 40.74
     },
     {
-      "text": "Haus,",
-      "start": 41.66,
-      "end": 41.98
-    },
-    {
-      "text": " ",
-      "start": 41.98,
-      "end": 42.06
-    },
-    {
-      "text": "und",
-      "start": 42.06,
-      "end": 42.14
+      "text": "habe.",
+      "start": 40.74,
+      "end": 41.1
     },
     {
       "text": " ",
-      "start": 42.14,
-      "end": 42.2
+      "start": 41.1,
+      "end": 41.101
     },
     {
-      "text": "das",
-      "start": 42.2,
-      "end": 42.44
+      "text": "Und",
+      "start": 41.7,
+      "end": 42
     },
     {
       "text": " ",
-      "start": 42.44,
-      "end": 42.52
+      "start": 42,
+      "end": 42.62
     },
     {
-      "text": "vierte",
-      "start": 42.52,
+      "text": "die",
+      "start": 42.62,
+      "end": 42.72
+    },
+    {
+      "text": " ",
+      "start": 42.72,
       "end": 42.82
     },
     {
-      "text": " ",
+      "text": "einzige,",
       "start": 42.82,
-      "end": 42.86
-    },
-    {
-      "text": "Regal",
-      "start": 42.86,
-      "end": 43.28
-    },
-    {
-      "text": " ",
-      "start": 43.28,
       "end": 43.34
     },
     {
-      "text": "schwang",
+      "text": " ",
       "start": 43.34,
-      "end": 43.72
+      "end": 43.82
+    },
+    {
+      "text": "die",
+      "start": 43.82,
+      "end": 43.92
     },
     {
       "text": " ",
-      "start": 43.72,
-      "end": 43.84
+      "start": 43.92,
+      "end": 43.98
+    },
+    {
+      "text": "sich",
+      "start": 43.98,
+      "end": 44.14
+    },
+    {
+      "text": " ",
+      "start": 44.14,
+      "end": 44.2
+    },
+    {
+      "text": "bezahlt",
+      "start": 44.2,
+      "end": 44.82
+    },
+    {
+      "text": " ",
+      "start": 44.82,
+      "end": 44.88
+    },
+    {
+      "text": "mache.",
+      "start": 44.88,
+      "end": 45.22
+    },
+    {
+      "text": "\r",
+      "start": 45.22,
+      "end": 45.82
+    },
+    {
+      "text": "\n",
+      "start": 45.82,
+      "end": 45.84
+    },
+    {
+      "text": "\r",
+      "start": 45.84,
+      "end": 45.841
+    },
+    {
+      "text": "\n",
+      "start": 45.841,
+      "end": 45.88
+    },
+    {
+      "text": "Oben",
+      "start": 45.9,
+      "end": 46.12
+    },
+    {
+      "text": " ",
+      "start": 46.12,
+      "end": 46.18
+    },
+    {
+      "text": "im",
+      "start": 46.18,
+      "end": 46.28
+    },
+    {
+      "text": " ",
+      "start": 46.28,
+      "end": 46.34
+    },
+    {
+      "text": "Turm",
+      "start": 46.34,
+      "end": 46.78
+    },
+    {
+      "text": " ",
+      "start": 46.78,
+      "end": 47.24
+    },
+    {
+      "text": "schlug",
+      "start": 47.24,
+      "end": 47.6
+    },
+    {
+      "text": " ",
+      "start": 47.6,
+      "end": 47.64
+    },
+    {
+      "text": "die",
+      "start": 47.64,
+      "end": 47.78
+    },
+    {
+      "text": " ",
+      "start": 47.78,
+      "end": 47.86
+    },
+    {
+      "text": "Uhr.",
+      "start": 47.86,
+      "end": 48.16
+    },
+    {
+      "text": " ",
+      "start": 48.16,
+      "end": 48.76
+    },
+    {
+      "text": "Eins.",
+      "start": 48.76,
+      "end": 49.32
+    },
+    {
+      "text": " ",
+      "start": 49.32,
+      "end": 49.321
+    },
+    {
+      "text": "Zwei.",
+      "start": 49.94,
+      "end": 50.36
+    },
+    {
+      "text": " ",
+      "start": 50.36,
+      "end": 50.361
+    },
+    {
+      "text": "Bei",
+      "start": 51.16,
+      "end": 51.36
+    },
+    {
+      "text": " ",
+      "start": 51.36,
+      "end": 51.44
+    },
+    {
+      "text": "zwölf",
+      "start": 51.44,
+      "end": 51.86
+    },
+    {
+      "text": " ",
+      "start": 51.86,
+      "end": 51.9
+    },
+    {
+      "text": "ging",
+      "start": 51.9,
+      "end": 52.04
+    },
+    {
+      "text": " ",
+      "start": 52.04,
+      "end": 52.08
+    },
+    {
+      "text": "ein",
+      "start": 52.08,
+      "end": 52.22
+    },
+    {
+      "text": " ",
+      "start": 52.22,
+      "end": 52.3
+    },
+    {
+      "text": "Ruck",
+      "start": 52.3,
+      "end": 52.5
+    },
+    {
+      "text": " ",
+      "start": 52.5,
+      "end": 52.56
+    },
+    {
+      "text": "durch",
+      "start": 52.56,
+      "end": 52.74
+    },
+    {
+      "text": " ",
+      "start": 52.74,
+      "end": 52.78
+    },
+    {
+      "text": "das",
+      "start": 52.8,
+      "end": 52.96
+    },
+    {
+      "text": " ",
+      "start": 52.96,
+      "end": 53.02
+    },
+    {
+      "text": "Haus,",
+      "start": 53.02,
+      "end": 53.32
+    },
+    {
+      "text": " ",
+      "start": 53.32,
+      "end": 53.4
+    },
+    {
+      "text": "und",
+      "start": 53.4,
+      "end": 53.48
+    },
+    {
+      "text": " ",
+      "start": 53.48,
+      "end": 53.54
+    },
+    {
+      "text": "das",
+      "start": 53.54,
+      "end": 53.72
+    },
+    {
+      "text": " ",
+      "start": 53.72,
+      "end": 53.78
+    },
+    {
+      "text": "vierte",
+      "start": 53.78,
+      "end": 54.06
+    },
+    {
+      "text": " ",
+      "start": 54.06,
+      "end": 54.12
+    },
+    {
+      "text": "Regal",
+      "start": 54.12,
+      "end": 54.54
+    },
+    {
+      "text": " ",
+      "start": 54.54,
+      "end": 54.58
+    },
+    {
+      "text": "schwang",
+      "start": 54.58,
+      "end": 54.96
+    },
+    {
+      "text": " ",
+      "start": 54.96,
+      "end": 55.1
     },
     {
       "text": "auf",
-      "start": 43.84,
-      "end": 44.08
+      "start": 55.1,
+      "end": 55.34
     },
     {
       "text": " ",
-      "start": 44.08,
-      "end": 44.58
+      "start": 55.34,
+      "end": 55.78
     },
     {
       "text": "wie",
-      "start": 44.58,
-      "end": 44.9
+      "start": 55.78,
+      "end": 55.98
     },
     {
       "text": " ",
-      "start": 44.9,
-      "end": 45.02
+      "start": 55.98,
+      "end": 56.08
     },
     {
       "text": "eine",
-      "start": 45.02,
-      "end": 45.34
+      "start": 56.08,
+      "end": 56.3
     },
     {
       "text": " ",
-      "start": 45.34,
-      "end": 45.44
+      "start": 56.3,
+      "end": 56.5
     },
     {
       "text": "Tür.",
-      "start": 45.44,
-      "end": 45.8
+      "start": 56.5,
+      "end": 56.86
     }
   ]
 }
