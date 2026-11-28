@@ -150,7 +150,7 @@
       {"at": "fiel ihr etwas in den Schoß", "edge": "end", "sound": "paper", "gain": -10}
     ],
     "day-16/narration": [
-      {"at": "start", "to": "end", "sound": "market", "gain": -12, "fadeIn": 2, "fadeOut": 3}
+      {"at": "start", "to": "end", "sound": "market", "gain": -20, "fadeIn": 2, "fadeOut": 3}
     ],
     "day-16/continuation": [
       {"at": "Auf dem Rückweg", "to": "end", "sound": "snow-steps", "gain": -12, "fadeIn": 1.5, "fadeOut": 2.5},
