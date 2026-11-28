@@ -15,7 +15,8 @@
     "tts:record": "node --env-file-if-exists=.env scripts/record.mjs",
     "tts:morse": "node --env-file-if-exists=.env scripts/morse.mjs",
     "tts:voices": "node --env-file-if-exists=.env scripts/tts-voices.mjs",
-    "sfx": "node --env-file-if-exists=.env scripts/sfx.mjs"
+    "sfx": "node --env-file-if-exists=.env scripts/sfx.mjs",
+    "video": "node scripts/video.mjs"
   },
   "dependencies": {
     "qrcode": "^1.5.4",
